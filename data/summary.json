@@ -1,0 +1,24 @@
+{
+ "top5_like_share_by_team": {
+  "KKR": 58.2,
+  "Punjab Kings": 53.3,
+  "RCB": 50.5,
+  "Rajasthan Royals": 43.8
+ },
+ "collected": 12048,
+ "rcb_collected": 7970,
+ "rcb_with_text": 7723,
+ "with_text": 11699,
+ "slogans": {
+  "3peat": 785,
+  "ee sala cup": 73,
+  "salanu (this time too)": 17
+ },
+ "rcb_comment_likes": 31577,
+ "rival_fan_comments": 20,
+ "rival_fan_positive": 0.8,
+ "top5_like_share": 50.5,
+ "kannada_script": 110,
+ "scene_mentions": 335,
+ "scene_9_to_10": 171
+}

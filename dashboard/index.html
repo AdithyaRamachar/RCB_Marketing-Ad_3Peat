@@ -1,0 +1,311 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+@font-face{font-family:"Barlow Condensed";src:url("{{barlow-condensed-700.woff2}}") format("woff2");font-weight:700;font-display:swap}
+.mp{--red:#c8102e;--gold:#d8b25a;--ink:#17120f;--mute:#6a605a;--line:#e6dfd8;--paper:#f6f2ed;--grey:#b9b0a8;display:grid;gap:18px;font-family:var(--font-anthropic-sans,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif);font-size:15px;line-height:1.45;color:var(--ink);background:var(--paper);padding:0 0 22px;border-radius:14px;overflow:hidden}
+.mp *{box-sizing:border-box}
+.mp h1,.mp h2,.mp-big,.mp-tab{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700}
+.mp h1{font-size:clamp(38px,7vw,68px);line-height:.92;text-transform:uppercase;margin:0;color:#fff}
+.mp h2{font-size:23px;line-height:1.15;margin:0 0 4px;color:var(--ink)}
+.mp p{margin:0;max-width:72ch}
+.mp .mp-note{color:var(--mute);font-size:13px;margin:0 0 12px}
+.mp-hero{background:linear-gradient(115deg,#0d0a0a 0 46%,#5c0a18 46.2% 62%,#c8102e 62.2%);color:#fff;padding:26px 28px 0;display:grid;gap:22px}
+.mp-top{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center}
+.mp-crest{height:128px;width:auto;display:block}
+.mp-ipl{background:#fff;border-radius:8px;padding:9px 12px;display:block;height:66px;width:auto}
+.mp-hero p{color:#f3e9e2;font-size:16px;margin-top:10px;max-width:46ch}
+.mp-score{display:grid;grid-template-columns:repeat(4,1fr);background:#0d0a0a;margin:0 -28px;border-top:3px solid var(--gold)}
+.mp-score div{padding:14px 28px 16px}
+.mp-score div+div{border-left:1px solid #352a27}
+.mp-score .mp-big{font-size:46px;line-height:1;color:var(--gold)}
+.mp-score .mp-lab{color:#d9cdc5}
+.mp-tabs{display:flex;flex-wrap:wrap;gap:4px 6px;padding:0 22px;border-bottom:1px solid var(--line)}
+.mp-tab{appearance:none;background:none;border:0;border-bottom:4px solid transparent;padding:8px 10px;font-size:20px;color:var(--mute);cursor:pointer}
+.mp-tab:hover{color:var(--ink)}
+.mp-tab[aria-selected=true]{color:var(--red);border-color:var(--red)}
+.mp-tab:focus-visible{outline:2px solid var(--red);outline-offset:-2px}
+.mp-page{display:grid;gap:18px;padding:0 22px}
+.mp-page[hidden]{display:none}
+.mp-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.mp-two{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.mp-kpis{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+.mp-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;min-width:0}
+.mp-big{font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums;display:block}
+.mp-lab{color:var(--mute);font-size:13px}
+.mp-chart{position:relative;min-height:130px}
+.mp-chart svg{display:block;width:100%}
+.mp-chart text{font-size:13px;fill:var(--ink)}
+.mp-chart .mp-q{fill:var(--mute)}
+.mp-chart .mp-v{font-weight:600}
+.mp-tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;border-radius:6px;padding:6px 9px;font-size:13px;max-width:240px;z-index:2}
+.mp-scroll{overflow-x:auto}
+.mp table{border-collapse:collapse;width:100%;font-size:14px}
+.mp th,.mp td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.mp th{color:var(--mute);font-weight:600;border-bottom:2px solid var(--ink)}
+.mp tr:last-child td{border-bottom:0}
+.mp .mp-n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mp-team{display:inline-flex;align-items:center;gap:9px;font-weight:600}
+.mp-team img{width:26px;height:32px;object-fit:contain}
+.mp-key{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0 0 8px;font-size:13px;color:var(--mute)}
+.mp-key i{display:inline-block;width:11px;height:11px;margin-right:6px;border-radius:2px}
+.mp select{font:inherit;color:var(--ink);background:#fff;border:1px solid var(--grey);border-radius:6px;padding:4px 8px}
+.mp-foot{padding:0 22px;font-size:13px;color:var(--mute)}
+@media (max-width:640px){.mp-hero{padding:20px 18px 0;background:linear-gradient(160deg,#0d0a0a 0 58%,#5c0a18 58.2% 74%,#c8102e 74.2%)}.mp-top{grid-template-columns:auto 1fr;gap:14px}.mp-top>div{grid-column:1/-1;grid-row:2}.mp-ipl{justify-self:end;height:52px}.mp-crest{height:84px}.mp-score{grid-template-columns:1fr 1fr;margin:0 -18px}.mp-score div{padding:12px 18px}.mp-score div:nth-child(3){border-left:0}.mp-score div:nth-child(n+3){border-top:1px solid #352a27}.mp-score .mp-big{font-size:36px}.mp-page{padding:0 14px}.mp-tabs{padding:0 10px}.mp-tab{font-size:18px}}
+@media print{.mp-page[hidden]{display:grid!important}.mp-page{break-before:page}.mp-tabs{display:none}}
+</style>
+<div class="mp">
+<header class="mp-hero">
+<div class="mp-top"><img class="mp-crest" src="{{rcb.webp}}" alt="Royal Challengers Bengaluru logo"><div><h1 id="title">Mission 3PEAT</h1><p>How RCB's AI film performed, what fans said about it, and how it compares with three rival team films. Data collected on 26 December 2026.</p></div><img class="mp-ipl" src="{{ipl.webp}}" alt="Indian Premier League logo"></div>
+<div class="mp-score"><div><span class="mp-big" data-draw="v-ig" data-source="instagram" data-field="views" data-where="team=RCB">—</span><span class="mp-lab">Instagram views</span></div><div><span class="mp-big" data-draw="v-views" data-source="scorecard" data-field="views" data-where="team=RCB">—</span><span class="mp-lab">YouTube views</span></div><div><span class="mp-big" data-draw="v-er" data-source="scorecard" data-field="engagement_rate" data-where="team=RCB">—</span><span class="mp-lab">YouTube engagement, 1st of 4 films</span></div><div><span class="mp-big" data-draw="v-ig-er" data-source="instagram" data-field="engagement_rate" data-where="team=RCB">—</span><span class="mp-lab">Instagram engagement, 3rd of 4 films</span></div></div>
+</header>
+<div class="mp-tabs" role="tablist" aria-label="Pages">
+<button class="mp-tab" role="tab" id="tab-overview" data-page="overview" aria-controls="overview" aria-selected="true">Campaign overview</button>
+<button class="mp-tab" role="tab" id="tab-creative" data-page="creative" aria-controls="creative" aria-selected="false">Creative performance</button>
+<button class="mp-tab" role="tab" id="tab-conversations" data-page="conversations" aria-controls="conversations" aria-selected="false">Consumer conversations</button>
+<button class="mp-tab" role="tab" id="tab-benchmarks" data-page="benchmarks" aria-controls="benchmarks" aria-selected="false">Competitive benchmarks</button>
+</div>
+
+<section class="mp-page" id="overview" role="tabpanel" aria-labelledby="tab-overview">
+<div class="mp-card" id="card-platforms"><h2>Results by platform</h2><p class="mp-note">Totals from RCB's own posts. Each platform counts a view differently, so do not add them. Instagram rounds large counts.</p><div class="mp-scroll"><table data-source="platforms" data-row-key="platform"><thead><tr><th data-field="platform">Platform</th><th class="mp-n" data-field="views">Views</th><th class="mp-n" data-field="likes">Likes</th><th class="mp-n" data-field="comments">Comments</th><th class="mp-n" data-field="reposts">Reposts</th><th class="mp-n" data-field="shares">Shares</th></tr></thead><tbody data-draw="t-platforms"></tbody></table></div></div>
+<div class="mp-kpis">
+<div class="mp-card" id="kpi-likes"><span class="mp-lab">YouTube likes</span><span class="mp-big" data-draw="k-likes" data-source="scorecard" data-field="likes" data-where="team=RCB">—</span></div>
+<div class="mp-card" id="kpi-comments"><span class="mp-lab">YouTube comments</span><span class="mp-big" data-draw="k-comments" data-source="scorecard" data-field="comments" data-where="team=RCB">—</span></div>
+<div class="mp-card" id="kpi-like-rate"><span class="mp-lab">YouTube like rate, %</span><span class="mp-big" data-draw="k-lr" data-source="scorecard" data-field="like_rate" data-where="team=RCB">—</span></div>
+<div class="mp-card" id="kpi-ratio"><span class="mp-lab">YouTube likes per comment</span><span class="mp-big" data-draw="k-lpc" data-source="scorecard" data-field="likes_per_comment" data-where="team=RCB">—</span></div>
+</div>
+<div class="mp-grid">
+<div class="mp-card" id="card-views" data-embeddable><h2>Views in the first 37 hours</h2><p class="mp-note">YouTube views. No public reading exists before hour 7. X and Instagram do not publish past counts.</p><div class="mp-chart" data-draw="views" data-source="views_tracker"></div></div>
+<div class="mp-card" id="card-comments" data-embeddable><h2>How fast each conversation grew</h2><p class="mp-note">Top-level comments by hours since each film's release.</p><div class="mp-chart" data-draw="curve" data-source="comment_curve"></div></div>
+</div>
+<div class="mp-card" id="card-timepoints"><h2>Reach checkpoints</h2><p class="mp-note">Views are estimates between public readings. Comments are counted from their timestamps.</p><div class="mp-scroll"><table data-source="reach" data-row-key="hours"><thead><tr><th data-field="hours">Hours</th><th class="mp-n" data-field="est_views">RCB views</th><th class="mp-n" data-field="RCB">RCB comments</th><th class="mp-n" data-field="Punjab Kings">Punjab comments</th><th class="mp-n" data-field="Rajasthan Royals">Rajasthan comments</th><th class="mp-n" data-field="KKR">KKR comments</th></tr></thead><tbody data-draw="t-reach"></tbody></table></div></div>
+</section>
+
+<section class="mp-page" id="creative" role="tabpanel" aria-labelledby="tab-creative" hidden>
+<div class="mp-grid">
+<div class="mp-card" id="card-scores" data-embeddable><h2>Creative scores out of 5</h2><p class="mp-note">Judged from a manual viewing. One viewer, so treat as opinion.</p><div class="mp-chart" data-draw="scores" data-source="creative_scores"></div></div>
+<div class="mp-card" id="card-scenes" data-embeddable><h2>Moments viewers cited</h2><p class="mp-note">Timestamps written in comments, per 30 seconds of film. Kohli's entrance is at 9:15.</p><div class="mp-chart" data-draw="scenes" data-source="scenes"></div></div>
+</div>
+<div class="mp-grid">
+<div class="mp-card" id="card-titles"><h2>One club, two teams</h2><p class="mp-note">The women won the club's first title. Both teams have two, and both are chasing a third.</p><div class="mp-scroll"><table data-source="titles" data-row-key="season"><thead><tr><th data-field="season">Title</th><th data-field="team">Team</th><th data-field="result">What it was</th></tr></thead><tbody data-draw="t-titles"></tbody></table></div></div>
+<div class="mp-card" id="card-women" data-embeddable><h2>The women's team on RCB's YouTube channel</h2><p class="mp-note">Videos with the women's team or WPL in the title, % of the channel, 1 January to 19 December 2026.</p><div class="mp-chart" data-draw="women" data-source="women_channel"></div></div>
+</div>
+<div class="mp-card" id="card-obs"><h2>What the scores rest on</h2><div class="mp-scroll"><table data-source="creative_scores" data-row-key="dimension"><thead><tr><th data-field="dimension">Dimension</th><th class="mp-n" data-field="score">Score</th><th data-field="observation">Observation</th></tr></thead><tbody data-draw="t-scores"></tbody></table></div></div>
+</section>
+
+<section class="mp-page" id="conversations" role="tabpanel" aria-labelledby="tab-conversations" hidden>
+<div class="mp-card" id="card-themes" data-embeddable><h2>What each film's own viewers discussed and endorsed</h2><p class="mp-note" data-draw="themes-note" data-source="themes"></p>
+<label class="mp-lab" for="team-pick">Film</label> <select id="team-pick" data-draw="team-pick" data-source="themes"></select>
+<div class="mp-chart" data-draw="themes" data-source="themes"></div></div>
+<div class="mp-grid">
+<div class="mp-card" id="card-sentiment" data-embeddable><h2 data-draw="sentiment-title" data-source="sentiment"></h2><p class="mp-note" data-draw="sentiment-note" data-source="sentiment"></p><div class="mp-chart" data-draw="sentiment" data-source="sentiment"></div></div>
+<div class="mp-card" id="card-ai" data-embeddable><h2>What comments about AI say on RCB's film</h2><p class="mp-note">120 random RCB comments that mention AI, read one by one, %.</p><div class="mp-chart" data-draw="ai" data-source="ai_stance"></div></div>
+</div>
+</section>
+
+<section class="mp-page" id="benchmarks" role="tabpanel" aria-labelledby="tab-benchmarks" hidden>
+<div class="mp-grid mp-two">
+<div class="mp-card" id="card-er" data-embeddable><h2>YouTube engagement rate</h2><p class="mp-note">Likes plus comments, % of views. RCB leads on YouTube.</p><div class="mp-chart" data-draw="er" data-source="scorecard"></div></div>
+<div class="mp-card" id="card-vps" data-embeddable><h2>YouTube views per subscriber</h2><p class="mp-note">Reach relative to audience size. Punjab leads on this measure.</p><div class="mp-chart" data-draw="vps" data-source="scorecard"></div></div>
+<div class="mp-card" id="card-ig-er" data-embeddable><h2>Instagram engagement rate</h2><p class="mp-note">Likes plus comments, % of views. Punjab and KKR lead here. Both shared their posts with partner accounts.</p><div class="mp-chart" data-draw="ig-er" data-source="instagram"></div></div>
+<div class="mp-card" id="card-ig-share" data-embeddable><h2>Instagram share rate</h2><p class="mp-note">Shares, % of views. Punjab's film was passed on most often for its reach.</p><div class="mp-chart" data-draw="ig-share" data-source="instagram"></div></div>
+</div>
+<div class="mp-card" id="card-baseline"><h2>Each film against its own channel</h2><p class="mp-note">YouTube engagement rate, %, next to the typical rate for longer videos on the same channel. Punjab has too few longer videos to compare.</p><div class="mp-scroll"><table data-source="scorecard" data-row-key="team"><thead><tr><th data-field="team">Team</th><th class="mp-n" data-field="engagement_rate">This film</th><th class="mp-n" data-field="typical_engagement">Channel's typical</th><th class="mp-n" data-field="engagement_lift">Film ÷ typical</th></tr></thead><tbody data-draw="t-baseline"></tbody></table></div></div>
+<div class="mp-card" id="card-ig"><h2>Team films on Instagram</h2><p class="mp-note">Read from the public posts on 26 December 2026.</p><div class="mp-scroll"><table data-source="instagram" data-row-key="team"><thead><tr><th data-field="team">Team</th><th class="mp-n" data-field="views">Views</th><th class="mp-n" data-field="likes">Likes</th><th class="mp-n" data-field="comments">Comments</th><th class="mp-n" data-field="shares">Shares</th><th class="mp-n" data-field="views_per_follower">Views per follower</th></tr></thead><tbody data-draw="t-ig"></tbody></table></div></div>
+<div class="mp-card" id="card-films"><h2>Team films on YouTube</h2><p class="mp-note">Paid promotion is not public and is not adjusted for.</p><div class="mp-scroll"><table data-source="scorecard" data-row-key="team"><thead><tr><th data-field="team">Team</th><th class="mp-n" data-field="views">Views</th><th class="mp-n" data-field="likes">Likes</th><th class="mp-n" data-field="comments">Comments</th><th class="mp-n" data-field="days_live">Days live</th><th class="mp-n" data-field="seconds">Length, sec</th></tr></thead><tbody data-draw="t-films"></tbody></table></div></div>
+<div class="mp-card" id="card-brands"><h2>AI advertising beyond cricket</h2><p class="mp-note">Results come from different sources and are not directly comparable.</p><div class="mp-scroll"><table data-source="brands" data-row-key="brand"><thead><tr><th data-field="brand">Brand</th><th data-field="format">How AI was used</th><th data-field="result">Result</th><th data-field="lesson">Lesson</th></tr></thead><tbody data-draw="t-brands"></tbody></table></div></div>
+<div class="mp-card" id="card-opps"><h2>Opportunities for RCB</h2><p class="mp-note">Rated 1 (low) to 3 (high) by judgement, in priority order.</p><div class="mp-scroll"><table data-source="opportunities" data-row-key="action"><thead><tr><th data-field="action">Action</th><th class="mp-n" data-field="evidence">Evidence</th><th class="mp-n" data-field="impact">Impact</th><th class="mp-n" data-field="effort">Effort</th></tr></thead><tbody data-draw="t-opps"></tbody></table></div></div>
+</section>
+<p class="mp-foot">Independent portfolio project, not affiliated with or endorsed by RCB, the IPL or any team. Logos belong to their owners and are used only to identify each team.</p>
+</div>
+<script>
+const nf = d3.format(','), RED = '#c8102e', GREY = '#b9b0a8';
+// Punjab is shown in the bronze of its crest, because its red is too close to RCB's.
+const TEAMS = {
+  RCB: { color: RED, logo: '{{rcb.webp}}' },
+  'Punjab Kings': { color: '#b0762c', logo: '{{pbks.webp}}' },
+  'Rajasthan Royals': { color: '#ea1985', logo: '{{rr.webp}}' },
+  KKR: { color: '#3a225d', logo: '{{kkr.webp}}' },
+};
+const teamColor = (t) => (TEAMS[t] ? TEAMS[t].color : GREY);
+const rowsOf = (id) => { const g = dash.data(id); return g.status === 'ok' ? g.data : null; };
+const fail = (el, id) => { const s = dash.data(id).status; el.textContent = s === 'error' ? 'This part could not load.' : ''; };
+
+function value(name, field, fmt, id = 'scorecard') {
+  dash.draw(name, (el) => {
+    const r = (rowsOf(id) || []).find((d) => d.team === 'RCB');
+    el.textContent = r ? fmt(+r[field]) : '—';
+  });
+}
+value('v-views', 'views', d3.format('.3s')); value('v-ig', 'views', d3.format('.3s'), 'instagram');
+value('v-er', 'engagement_rate', (v) => d3.format('.1f')(v) + '%'); value('v-ig-er', 'engagement_rate', (v) => d3.format('.1f')(v) + '%', 'instagram');
+value('k-likes', 'likes', nf); value('k-comments', 'comments', nf);
+value('k-lr', 'like_rate', d3.format('.1f')); value('k-lpc', 'likes_per_comment', d3.format('.0f'));
+
+function tipFor(el) {
+  const t = d3.select(el).append('div').attr('class', 'mp-tip').style('display', 'none');
+  return {
+    show(e, text) {
+      t.style('display', 'block').text(text);
+      const [x, y] = d3.pointer(e, el), w = t.node().offsetWidth;
+      t.style('left', Math.max(0, Math.min(x + 12, el.clientWidth - w)) + 'px').style('top', Math.max(0, y - 40) + 'px');
+    },
+    hide() { t.style('display', 'none'); },
+  };
+}
+
+function hbars(el, rows, { label, series, fmt, max }) {
+  el.replaceChildren();
+  const W = el.clientWidth || 340, left = Math.min(190, W * 0.42), bh = series.length > 1 ? 12 : 24;
+  const step = series.length * (bh + 3) + 15, H = rows.length * step + 8;
+  const svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+    .attr('aria-label', rows.map((r) => `${label(r)}: ${series.map((s) => fmt(+r[s.key])).join(', ')}`).join('; '));
+  const x = d3.scaleLinear([0, max || d3.max(rows, (r) => d3.max(series, (s) => +r[s.key]))], [0, W - left - 52]);
+  const tip = tipFor(el);
+  rows.forEach((r, i) => {
+    const y = i * step + 6, team = TEAMS[label(r)], edge = left - 8 - (team ? 34 : 0);
+    if (team) svg.append('image').attr('href', team.logo).attr('x', left - 34).attr('y', y + (series.length * (bh + 3) - 3) / 2 - 15).attr('width', 26).attr('height', 30);
+    const text = svg.append('text').attr('x', edge).attr('text-anchor', 'end');
+    const words = label(r).split(' '), lines = [''];
+    words.forEach((w) => { const l = lines.length - 1; if ((lines[l] + ' ' + w).length * 7 > edge && lines[l]) lines.push(w); else lines[l] = (lines[l] + ' ' + w).trim(); });
+    const mid = y + (series.length * (bh + 3) - 3) / 2 + 4 - (lines.length - 1) * 7;
+    lines.forEach((l, j) => text.append('tspan').attr('x', edge).attr('y', mid + j * 14).text(l));
+    series.forEach((s, j) => {
+      const v = +r[s.key], yy = y + j * (bh + 3);
+      svg.append('rect').attr('x', left).attr('y', yy).attr('width', Math.max(1, x(v))).attr('height', bh).style('fill', s.color(r))
+        .on('pointermove', (e) => tip.show(e, `${label(r)}: ${fmt(v)}${s.name ? ' ' + s.name : ''}`)).on('pointerleave', tip.hide);
+      svg.append('text').attr('class', 'mp-v').attr('x', left + x(v) + 6).attr('y', yy + bh / 2 + 4).text(fmt(v));
+    });
+  });
+}
+
+function lines(el, groups, { yfmt, xmax, xlab, unit }) {
+  el.replaceChildren();
+  const key = d3.select(el).append('div').attr('class', 'mp-key');
+  if (groups.length > 1) groups.forEach((g) => { const s = key.append('span'); s.append('i').style('background', g.color); s.append('span').text(g.name); });
+  const W = el.clientWidth || 340, H = 240, m = { l: 44, r: 16, t: 10, b: 34 };
+  const x = d3.scaleLinear([0, xmax], [m.l, W - m.r]);
+  const y = d3.scaleLinear([0, d3.max(groups, (g) => d3.max(g.pts, (p) => p[1]))], [H - m.b, m.t]).nice(4);
+  const svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+    .attr('aria-label', groups.map((g) => `${g.name} ends at ${nf(g.pts.at(-1)[1])}`).join('; '));
+  y.ticks(4).forEach((t) => {
+    svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t)).attr('y2', y(t)).style('stroke', '#ece5de');
+    svg.append('text').attr('class', 'mp-q').attr('x', m.l - 6).attr('y', y(t) + 4).attr('text-anchor', 'end').text(yfmt(t));
+  });
+  x.ticks(W < 420 ? 4 : 7).forEach((t) => svg.append('text').attr('class', 'mp-q').attr('x', x(t)).attr('y', H - 16).attr('text-anchor', 'middle').text(t));
+  svg.append('text').attr('class', 'mp-q').attr('x', W - m.r).attr('y', H - 2).attr('text-anchor', 'end').text(xlab);
+  groups.forEach((g) => svg.append('path').attr('d', d3.line((p) => x(p[0]), (p) => y(p[1]))(g.pts)).style('fill', 'none').style('stroke', g.color).style('stroke-width', g.name === 'RCB' ? 3.5 : 2.2));
+  const tip = tipFor(el), rule = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', '#6a605a').style('display', 'none');
+  svg.on('pointermove', (e) => {
+    const h = x.invert(d3.pointer(e, svg.node())[0]), near = (g) => d3.least(g.pts, (p) => Math.abs(p[0] - h));
+    const p0 = near(groups[0]);
+    rule.style('display', null).attr('x1', x(p0[0])).attr('x2', x(p0[0]));
+    tip.show(e, `Hour ${d3.format('.0f')(p0[0])}: ` + groups.map((g) => `${groups.length > 1 ? g.name + ' ' : ''}${nf(near(g)[1])}`).join(', ') + ` ${unit}`);
+  }).on('pointerleave', () => { tip.hide(); rule.style('display', 'none'); });
+}
+
+dash.draw('views', (el) => {
+  const r = rowsOf('views_tracker'); if (!r) return fail(el, 'views_tracker');
+  lines(el, [{ name: 'RCB', color: RED, pts: r.map((d) => [+d.hours, +d.views]) }], { yfmt: d3.format('.2~s'), xmax: 38, xlab: 'Hours since release', unit: 'views' });
+});
+dash.draw('curve', (el) => {
+  const r = rowsOf('comment_curve'); if (!r) return fail(el, 'comment_curve');
+  const g = d3.groups(r, (d) => d.team).map(([name, v]) => ({ name, color: teamColor(name), pts: v.map((d) => [+d.hour, +d.comments]) }));
+  lines(el, g, { yfmt: d3.format('.2~s'), xmax: 144, xlab: 'Hours since release', unit: 'comments' });
+});
+dash.draw('scores', (el) => {
+  const r = rowsOf('creative_scores'); if (!r) return fail(el, 'creative_scores');
+  hbars(el, r, { label: (d) => d.dimension, series: [{ key: 'score', color: () => RED }], fmt: d3.format('.0f'), max: 5 });
+});
+dash.draw('scenes', (el) => {
+  const r = rowsOf('scenes'); if (!r) return fail(el, 'scenes');
+  el.replaceChildren();
+  const W = el.clientWidth || 340, H = 240, x = d3.scaleBand(r.map((d) => d.time), [8, W - 8]).padding(0.2);
+  const y = d3.scaleLinear([0, d3.max(r, (d) => +d.mentions)], [H - 26, 22]), top = d3.max(r, (d) => +d.mentions);
+  const svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', `Most cited moment: ${r.find((d) => +d.mentions === top).time}, ${top} mentions`);
+  const tip = tipFor(el);
+  r.forEach((d, i) => {
+    svg.append('rect').attr('x', x(d.time)).attr('y', y(+d.mentions)).attr('width', x.bandwidth()).attr('height', H - 26 - y(+d.mentions)).style('fill', +d.mentions === top ? RED : GREY)
+      .on('pointermove', (e) => tip.show(e, `${d.time}: ${d.mentions} mentions`)).on('pointerleave', tip.hide);
+    if (+d.mentions > 20) svg.append('text').attr('x', x(d.time) + x.bandwidth() / 2).attr('y', y(+d.mentions) - 5).attr('text-anchor', 'middle').text(d.mentions);
+    if (i % (W < 420 ? 6 : 2) === 0) svg.append('text').attr('class', 'mp-q').attr('x', x(d.time) + x.bandwidth() / 2).attr('y', H - 8).attr('text-anchor', 'middle').text(d.time);
+  });
+});
+dash.draw('women', (el) => {
+  const r = rowsOf('women_channel'); if (!r) return fail(el, 'women_channel');
+  const w = r.find((d) => d.content.startsWith('Women'));
+  hbars(el, [{ n: 'Share of videos', v: w.video_share }, { n: 'Share of views', v: w.view_share }], { label: (d) => d.n, series: [{ key: 'v', name: '%', color: () => RED }], fmt: d3.format('.0f') });
+});
+let team = 'RCB';
+const TOP5 = { RCB: 51, 'Punjab Kings': 53, 'Rajasthan Royals': 44, KKR: 58 };
+const ACCURACY = { RCB: [89, 200], 'Punjab Kings': [80, 100], 'Rajasthan Royals': [88, 100], KKR: [86, 100] };
+const CAUTION = { RCB: 'It misses some criticism.', 'Punjab Kings': 'Mixed Punjabi and Hindi slang makes it the least accurate.', 'Rajasthan Royals': 'It rates fewer comments positive than the sample does.', KKR: 'It misses about half of the criticism.' };
+dash.draw('team-pick', (sel) => {
+  const r = rowsOf('themes') || [];
+  sel.replaceChildren(...[...new Set(r.map((d) => d.team))].map((t) => new Option(t)));
+  sel.value = team;
+  sel.onchange = () => { team = sel.value; ['themes', 'themes-note', 'sentiment', 'sentiment-title', 'sentiment-note'].forEach((n) => dash.draw(n)); };
+});
+dash.draw('themes', (el) => {
+  const r = rowsOf('themes'); if (!r) return fail(el, 'themes');
+  const mine = r.filter((d) => d.team === team).sort((a, b) => b.share - a.share);
+  hbars(el, mine, { label: (d) => d.theme, series: [{ key: 'share', name: '% of comments', color: () => GREY }, { key: 'like_share', name: '% of comment likes', color: () => teamColor(team) }], fmt: d3.format('.1f') });
+  const k = d3.select(el).insert('div', 'svg').attr('class', 'mp-key').style('margin-top', '10px');
+  [['Share of comments', GREY], ['Share of comment likes', teamColor(team)]].forEach(([n, c]) => { const s = k.append('span'); s.append('i').style('background', c); s.append('span').text(n); });
+});
+dash.draw('themes-note', (el) => {
+  el.textContent = `Share of this film's own comments against share of its own comment likes, %. Each film has its own themes, and themes overlap. Five comments hold ${TOP5[team]}% of the likes here.`;
+});
+dash.draw('sentiment-title', (el) => { el.textContent = `Sentiment towards ${team === 'RCB' || team === 'KKR' ? team + "'s" : team + "'"} film`; });
+dash.draw('sentiment-note', (el) => {
+  const r = (rowsOf('sentiment') || []).find((d) => d.team === team), [acc, n] = ACCURACY[team];
+  el.textContent = r ? `Share of ${r.labelled_comments} of this film's comments labelled by an AI assistant, %. Praise for another team counts as neutral. The model for the full set matched ${acc}% of ${n} test comments. ${CAUTION[team]}` : '';
+});
+dash.draw('sentiment', (el) => {
+  const r = rowsOf('sentiment'); if (!r) return fail(el, 'sentiment');
+  hbars(el, r.filter((d) => d.team === team), { label: (d) => d.sentiment[0].toUpperCase() + d.sentiment.slice(1), series: [{ key: 'labelled_share', name: '%', color: (d) => (d.sentiment === 'positive' ? teamColor(team) : GREY) }], fmt: d3.format('.1f'), max: 100 });
+});
+dash.draw('ai', (el) => {
+  const r = rowsOf('ai_stance'); if (!r) return fail(el, 'ai_stance');
+  const n = { praise: 'Praise', criticism: 'Criticism', asks_if_real: 'Asks if it is real', neutral_remark: 'Neutral remark' };
+  hbars(el, r, { label: (d) => n[d.stance] || d.stance, series: [{ key: 'share', name: '%', color: () => RED }], fmt: d3.format('.0f') });
+});
+for (const [name, key, f, id] of [['er', 'engagement_rate', '.1f', 'scorecard'], ['vps', 'views_per_subscriber', '.1f', 'scorecard'], ['ig-er', 'engagement_rate', '.1f', 'instagram'], ['ig-share', 'share_rate', '.1f', 'instagram']]) {
+  dash.draw(name, (el) => {
+    const r = rowsOf(id); if (!r) return fail(el, id);
+    hbars(el, [...r].sort((a, b) => b[key] - a[key]), { label: (d) => d.team, series: [{ key, color: (d) => teamColor(d.team) }], fmt: d3.format(f) });
+  });
+}
+function table(name, id, cols) {
+  dash.draw(name, (tb) => {
+    const r = rowsOf(id) || [];
+    tb.replaceChildren(...r.map((d) => {
+      const tr = document.createElement('tr'); tr.dataset.key = d[cols[0][0]];
+      cols.forEach(([k, f]) => { const td = document.createElement('td'); if (f) td.className = 'mp-n'; 
+        const v = d[k] === null || d[k] === '' ? 'Not available' : f ? f(+d[k]) : d[k];
+        if (k === 'team' && TEAMS[v]) {
+          const w = document.createElement('span'), img = new Image(); w.className = 'mp-team'; img.src = TEAMS[v].logo; img.alt = ''; w.append(img, v); td.append(w);
+        } else td.textContent = v;
+        tr.append(td); });
+      return tr;
+    }));
+  });
+}
+table('t-reach', 'reach', [['hours'], ['est_views', nf], ['RCB', nf], ['Punjab Kings', nf], ['Rajasthan Royals', nf], ['KKR', nf]]);
+table('t-platforms', 'platforms', [['platform'], ['views', nf], ['likes', nf], ['comments', nf], ['reposts', nf], ['shares', nf]]);
+table('t-titles', 'titles', [['season'], ['team'], ['result']]);
+table('t-ig', 'instagram', [['team'], ['views', nf], ['likes', nf], ['comments', nf], ['shares', nf], ['views_per_follower', d3.format('.1f')]]);
+table('t-scores', 'creative_scores', [['dimension'], ['score', nf], ['observation']]);
+table('t-baseline', 'scorecard', [['team'], ['engagement_rate', d3.format('.1f')], ['typical_engagement', d3.format('.1f')], ['engagement_lift', (v) => d3.format('.1f')(v) + '×']]);
+table('t-films', 'scorecard', [['team'], ['views', nf], ['likes', nf], ['comments', nf], ['days_live', d3.format('.1f')], ['seconds', nf]]);
+table('t-brands', 'brands', [['brand'], ['format'], ['result'], ['lesson']]);
+table('t-opps', 'opportunities', [['action'], ['evidence', nf], ['impact', nf], ['effort', nf]]);
+
+function open(id) {
+  const pages = document.querySelectorAll('.mp-page');
+  if (![...pages].some((p) => p.id === id)) return;
+  pages.forEach((p) => { p.hidden = p.id !== id; });
+  document.querySelectorAll('.mp-tab').forEach((t) => t.setAttribute('aria-selected', String(t.dataset.page === id)));
+}
+document.querySelectorAll('.mp-tab').forEach((t) => t.addEventListener('click', () => { open(t.dataset.page); dash.setLink(t.dataset.page); }));
+if (location.hash) open(location.hash.slice(1));
+</script>

@@ -1,0 +1,6 @@
+private/
+models/
+__pycache__/
+.env
+.venv/
+dashboard/build/

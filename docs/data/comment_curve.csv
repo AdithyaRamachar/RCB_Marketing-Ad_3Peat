@@ -1,0 +1,293 @@
+hour,team,share,comments
+0,RCB,0.0,0
+2,RCB,16.7,1328
+4,RCB,29.8,2376
+6,RCB,38.7,3087
+8,RCB,44.9,3578
+10,RCB,51.6,4109
+12,RCB,57.8,4606
+14,RCB,62.9,5012
+16,RCB,65.0,5183
+18,RCB,65.6,5232
+20,RCB,65.9,5251
+22,RCB,66.5,5304
+24,RCB,69.0,5498
+26,RCB,71.7,5715
+28,RCB,74.1,5903
+30,RCB,76.2,6070
+32,RCB,77.7,6191
+34,RCB,79.7,6355
+36,RCB,82.2,6550
+38,RCB,84.2,6713
+40,RCB,85.0,6771
+42,RCB,85.2,6792
+44,RCB,85.4,6805
+46,RCB,85.7,6829
+48,RCB,86.4,6890
+50,RCB,87.4,6969
+52,RCB,88.2,7033
+54,RCB,89.1,7098
+56,RCB,89.7,7147
+58,RCB,90.4,7204
+60,RCB,91.1,7258
+62,RCB,91.6,7301
+64,RCB,91.9,7327
+66,RCB,92.0,7332
+68,RCB,92.0,7333
+70,RCB,92.1,7341
+72,RCB,92.4,7363
+74,RCB,92.7,7386
+76,RCB,92.9,7408
+78,RCB,93.3,7435
+80,RCB,93.6,7459
+82,RCB,94.0,7491
+84,RCB,94.3,7515
+86,RCB,94.6,7537
+88,RCB,94.7,7549
+90,RCB,94.8,7553
+92,RCB,94.8,7554
+94,RCB,94.9,7560
+96,RCB,95.1,7576
+98,RCB,95.3,7596
+100,RCB,95.6,7616
+102,RCB,95.7,7631
+104,RCB,96.1,7656
+106,RCB,96.4,7680
+108,RCB,96.6,7699
+110,RCB,96.9,7721
+112,RCB,96.9,7726
+114,RCB,97.0,7728
+116,RCB,97.0,7728
+118,RCB,97.0,7732
+120,RCB,97.2,7744
+122,RCB,97.3,7755
+124,RCB,97.6,7782
+126,RCB,97.9,7803
+128,RCB,98.2,7830
+130,RCB,98.5,7853
+132,RCB,98.8,7877
+134,RCB,99.1,7902
+136,RCB,99.2,7908
+138,RCB,99.3,7916
+140,RCB,99.3,7917
+142,RCB,99.3,7918
+144,RCB,99.4,7925
+0,Punjab Kings,0.0,0
+2,Punjab Kings,8.9,181
+4,Punjab Kings,12.5,254
+6,Punjab Kings,14.1,286
+8,Punjab Kings,14.8,300
+10,Punjab Kings,16.9,343
+12,Punjab Kings,21.3,433
+14,Punjab Kings,27.7,562
+16,Punjab Kings,33.1,673
+18,Punjab Kings,36.7,745
+20,Punjab Kings,39.3,799
+22,Punjab Kings,42.9,872
+24,Punjab Kings,46.1,936
+26,Punjab Kings,49.4,1004
+28,Punjab Kings,50.6,1027
+30,Punjab Kings,51.2,1039
+32,Punjab Kings,51.4,1044
+34,Punjab Kings,51.9,1055
+36,Punjab Kings,54.0,1096
+38,Punjab Kings,57.0,1157
+40,Punjab Kings,59.8,1214
+42,Punjab Kings,61.8,1256
+44,Punjab Kings,63.5,1290
+46,Punjab Kings,65.3,1327
+48,Punjab Kings,67.7,1374
+50,Punjab Kings,68.6,1394
+52,Punjab Kings,69.3,1407
+54,Punjab Kings,69.7,1416
+56,Punjab Kings,69.8,1418
+58,Punjab Kings,70.2,1426
+60,Punjab Kings,71.7,1457
+62,Punjab Kings,73.5,1492
+64,Punjab Kings,76.4,1551
+66,Punjab Kings,78.2,1588
+68,Punjab Kings,79.8,1621
+70,Punjab Kings,81.6,1657
+72,Punjab Kings,83.5,1695
+74,Punjab Kings,85.4,1734
+76,Punjab Kings,86.3,1752
+78,Punjab Kings,86.5,1756
+80,Punjab Kings,86.6,1759
+82,Punjab Kings,86.7,1760
+84,Punjab Kings,87.2,1771
+86,Punjab Kings,87.9,1786
+88,Punjab Kings,88.7,1801
+90,Punjab Kings,89.1,1810
+92,Punjab Kings,89.5,1818
+94,Punjab Kings,89.8,1823
+96,Punjab Kings,90.8,1845
+98,Punjab Kings,91.3,1854
+100,Punjab Kings,91.6,1860
+102,Punjab Kings,91.7,1862
+104,Punjab Kings,91.7,1862
+106,Punjab Kings,91.8,1865
+108,Punjab Kings,92.1,1871
+110,Punjab Kings,92.3,1875
+112,Punjab Kings,92.8,1884
+114,Punjab Kings,93.6,1901
+116,Punjab Kings,93.9,1908
+118,Punjab Kings,94.3,1915
+120,Punjab Kings,94.5,1920
+122,Punjab Kings,94.7,1923
+124,Punjab Kings,94.8,1925
+126,Punjab Kings,94.8,1925
+128,Punjab Kings,94.8,1925
+130,Punjab Kings,94.8,1925
+132,Punjab Kings,95.0,1930
+134,Punjab Kings,95.2,1933
+136,Punjab Kings,95.3,1936
+138,Punjab Kings,95.6,1941
+140,Punjab Kings,95.9,1948
+142,Punjab Kings,96.2,1954
+144,Punjab Kings,96.4,1958
+0,Rajasthan Royals,0.0,0
+2,Rajasthan Royals,15.3,233
+4,Rajasthan Royals,25.0,380
+6,Rajasthan Royals,33.4,508
+8,Rajasthan Royals,39.0,593
+10,Rajasthan Royals,41.5,630
+12,Rajasthan Royals,42.1,639
+14,Rajasthan Royals,42.8,650
+16,Rajasthan Royals,44.8,680
+18,Rajasthan Royals,48.7,740
+20,Rajasthan Royals,53.9,818
+22,Rajasthan Royals,58.7,891
+24,Rajasthan Royals,61.8,938
+26,Rajasthan Royals,64.7,983
+28,Rajasthan Royals,66.6,1012
+30,Rajasthan Royals,68.3,1037
+32,Rajasthan Royals,69.4,1054
+34,Rajasthan Royals,69.8,1060
+36,Rajasthan Royals,70.1,1065
+38,Rajasthan Royals,70.2,1067
+40,Rajasthan Royals,70.8,1075
+42,Rajasthan Royals,72.1,1095
+44,Rajasthan Royals,73.5,1117
+46,Rajasthan Royals,75.0,1139
+48,Rajasthan Royals,76.2,1158
+50,Rajasthan Royals,76.9,1168
+52,Rajasthan Royals,77.2,1173
+54,Rajasthan Royals,77.8,1182
+56,Rajasthan Royals,78.2,1188
+58,Rajasthan Royals,78.4,1191
+60,Rajasthan Royals,78.5,1192
+62,Rajasthan Royals,78.5,1192
+64,Rajasthan Royals,78.8,1197
+66,Rajasthan Royals,79.5,1207
+68,Rajasthan Royals,80.4,1221
+70,Rajasthan Royals,80.9,1229
+72,Rajasthan Royals,81.8,1242
+74,Rajasthan Royals,82.0,1246
+76,Rajasthan Royals,82.6,1254
+78,Rajasthan Royals,83.3,1266
+80,Rajasthan Royals,83.8,1273
+82,Rajasthan Royals,84.1,1277
+84,Rajasthan Royals,84.1,1278
+86,Rajasthan Royals,84.2,1279
+88,Rajasthan Royals,84.2,1279
+90,Rajasthan Royals,84.3,1280
+92,Rajasthan Royals,84.5,1283
+94,Rajasthan Royals,85.3,1295
+96,Rajasthan Royals,85.8,1303
+98,Rajasthan Royals,85.8,1303
+100,Rajasthan Royals,86.1,1308
+102,Rajasthan Royals,86.6,1315
+104,Rajasthan Royals,87.4,1327
+106,Rajasthan Royals,87.5,1329
+108,Rajasthan Royals,87.7,1332
+110,Rajasthan Royals,87.8,1334
+112,Rajasthan Royals,88.0,1337
+114,Rajasthan Royals,88.5,1345
+116,Rajasthan Royals,89.0,1352
+118,Rajasthan Royals,89.5,1359
+120,Rajasthan Royals,89.7,1363
+122,Rajasthan Royals,90.5,1374
+124,Rajasthan Royals,91.0,1383
+126,Rajasthan Royals,91.2,1386
+128,Rajasthan Royals,91.8,1394
+130,Rajasthan Royals,91.8,1395
+132,Rajasthan Royals,91.8,1395
+134,Rajasthan Royals,91.8,1395
+136,Rajasthan Royals,91.9,1396
+138,Rajasthan Royals,92.2,1400
+140,Rajasthan Royals,92.4,1403
+142,Rajasthan Royals,92.7,1408
+144,Rajasthan Royals,93.2,1415
+0,KKR,0.0,0
+2,KKR,17.2,91
+4,KKR,23.9,126
+6,KKR,29.0,153
+8,KKR,30.9,163
+10,KKR,33.0,174
+12,KKR,34.8,184
+14,KKR,37.1,196
+16,KKR,38.4,203
+18,KKR,38.4,203
+20,KKR,38.8,205
+22,KKR,39.4,208
+24,KKR,41.1,217
+26,KKR,43.8,231
+28,KKR,45.3,239
+30,KKR,47.0,248
+32,KKR,48.3,255
+34,KKR,49.2,260
+36,KKR,50.6,267
+38,KKR,52.7,278
+40,KKR,52.8,279
+42,KKR,53.0,280
+44,KKR,53.2,281
+46,KKR,54.4,287
+48,KKR,56.4,298
+50,KKR,58.7,310
+52,KKR,60.0,317
+54,KKR,61.4,324
+56,KKR,61.7,326
+58,KKR,62.5,330
+60,KKR,63.3,334
+62,KKR,63.6,336
+64,KKR,64.2,339
+66,KKR,64.2,339
+68,KKR,64.6,341
+70,KKR,65.7,347
+72,KKR,67.6,357
+74,KKR,68.9,364
+76,KKR,70.5,372
+78,KKR,71.4,377
+80,KKR,72.7,384
+82,KKR,76.3,403
+84,KKR,77.8,411
+86,KKR,78.8,416
+88,KKR,79.2,418
+90,KKR,79.5,420
+92,KKR,79.5,420
+94,KKR,80.3,424
+96,KKR,81.6,431
+98,KKR,83.0,438
+100,KKR,83.5,441
+102,KKR,85.2,450
+104,KKR,86.2,455
+106,KKR,87.1,460
+108,KKR,88.8,469
+110,KKR,89.8,474
+112,KKR,90.0,475
+114,KKR,90.0,475
+116,KKR,90.0,475
+118,KKR,90.7,479
+120,KKR,91.1,481
+122,KKR,91.9,485
+124,KKR,92.4,488
+126,KKR,93.2,492
+128,KKR,93.6,494
+130,KKR,93.9,496
+132,KKR,94.5,499
+134,KKR,95.1,502
+136,KKR,95.1,502
+138,KKR,95.1,502
+140,KKR,95.1,502
+142,KKR,95.5,504
+144,KKR,95.6,505

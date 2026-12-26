@@ -1,0 +1,13 @@
+team,sentiment,labelled_comments,labelled_share,model_comments,model_share
+RCB,positive,400,71.8,7723,71.9
+RCB,neutral,400,23.8,7723,24.6
+RCB,negative,400,4.5,7723,3.5
+Punjab Kings,positive,250,74.8,1973,71.2
+Punjab Kings,neutral,250,20.8,1973,24.8
+Punjab Kings,negative,250,4.4,1973,4.0
+Rajasthan Royals,positive,150,70.7,1489,63.3
+Rajasthan Royals,neutral,150,25.3,1489,32.8
+Rajasthan Royals,negative,150,4.0,1489,3.9
+KKR,positive,150,46.7,514,46.9
+KKR,neutral,150,41.3,514,47.3
+KKR,negative,150,12.0,514,5.8
