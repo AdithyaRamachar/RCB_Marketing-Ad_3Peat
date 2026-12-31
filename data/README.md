@@ -77,3 +77,14 @@ description or tags, or in the Instagram caption. **Campaign**: a phrase this fi
 **Standing**: the club's existing slogan, which fans were already using. **Baseline**: the phrase's share of
 that channel's comments in the six months before the film. **Carry**: its share of the comments on the
 channel's other videos in the 11 days after. A phrase with a baseline was not created by the campaign.
+
+### The same phrases on Instagram (added 31 December 2026)
+
+| File | What it holds |
+| --- | --- |
+| `cta_platform.csv` | Each phrase's share of comments and share of likes on YouTube and on Instagram, side by side |
+| `like_weighted.csv` | For each coding label, its share of comments and its share of likes, per team and per platform, with the lift between them |
+
+Instagram comments were kept without any identity, so these two files answer prevalence and endorsement
+only. No cohort, return rate or baseline exists for Instagram. Its like shares are fragile: the five
+most-liked comments hold 64% to 75% of each reel's likes.

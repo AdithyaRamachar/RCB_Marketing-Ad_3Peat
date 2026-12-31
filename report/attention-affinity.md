@@ -286,6 +286,41 @@ Three things fall out of this table.
    may well point the other way: people who already cared both repeated the slogan and came back.
    *Interpretation, medium confidence. It cannot support a claim that saying the words caused the return.*
 
+### The same test on Instagram
+
+Instagram is where most of the reach was, so the phrase test was run there too. Two things about that
+data decide how far it can be pushed. Only the comment text and its like count were kept, with no
+identity, so nobody can be followed over time and no known-or-new split exists on this platform. And the
+likes are concentrated: the five most-liked comments hold between 64% and 75% of each reel's likes, so an
+Instagram like share describes a handful of comments rather than a crowd.
+
+| Phrase | YouTube, % of comments | Instagram, % of comments | Instagram count |
+| --- | --- | --- | --- |
+| **Mission 3PEAT** | 10.29% | **12.08%** | 43 |
+| 3PEAT Namde (fan fusion) | 4.67% | 5.06% | 18 |
+| Ee Sala Cup Namde, on its own | 0.46% | 0.00% | 0 |
+| 12th Man Army | 0.45% | 0.28% | 1 |
+| Halla Bol (Rajasthan) | 1.48% | 1.34% | 2 |
+| Ami KKR (KKR) | 2.61% | **6.15%** | 8 |
+| Kolkata's Most Wanted (KKR) | 0.19% | 0.00% | 0 |
+| Greatness has many names (Punjab) | 0.10% | 0.00% | 0 |
+
+**The language result holds on a second, independent crowd.** The two platforms share almost no commenters
+and were collected in different ways, and RCB's campaign word lands in a slightly higher share of Instagram
+comments than YouTube ones. The fan fusion replicates too, at 5.06% against 4.67%. The club's own chant on
+its own does not appear once in 356 Instagram comments, while 18 comments carry the fused version. That is
+the clearest evidence in this study that the fusion is real behaviour and not a quirk of one comment
+section. *Fact for the counts; the Instagram sample is 356 RCB comments, so each point is worth about
+0.3 percentage points.*
+
+The second most-liked comment on RCB's reel, with 30,769 likes, is *"Operation 3-PEAT starts now"*.
+
+**What does not replicate is the like weighting.** On YouTube, comments about the club's past take 27.7% of
+the likes from 3.5% of the comments, a lift of 7.9×. On Instagram the same label takes 7.2% from 4.2%, a
+lift of 1.7×. With five comments holding most of a reel's likes, the Instagram figure cannot carry weight
+either way. The like-weighted findings in this study are YouTube findings, and `data/like_weighted.csv`
+publishes both platforms side by side so the difference is visible.
+
 ### Did the words outlive the film?
 
 | Phrase | Club | Origin | Before the film | On the film | On the channel's other videos after |
@@ -431,7 +466,10 @@ test. A second human coder would be a stronger check and is the first thing to a
 6. **The indices are ordinal.** They rank four films against each other and mean nothing in isolation. The
    affinity index now carries a sixth component, uptake of the club's promoted words; the five-component
    version is published beside it so the effect of adding it is visible.
-7. **The call-to-action comparison is uneven by nature.** Two clubs promoted new phrases and two promoted
+7. **Instagram cannot answer the behavioural questions.** No commenter identity was kept, so the platform
+   contributes prevalence and nothing about the same person over time. Its sample is 739 comments with
+   text, and its likes sit in a handful of comments.
+8. **The call-to-action comparison is uneven by nature.** Two clubs promoted new phrases and two promoted
    slogans their fans already used, so a low uptake score can mean the film gave fans nothing new to say
    rather than that fans ignored it.
 
