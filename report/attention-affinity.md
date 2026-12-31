@@ -39,7 +39,7 @@ Four findings carry the study.
    5.5% of comments and drew 0.8% of likes. The audience endorsed memory and dismissed the technology.
    *Fact, high confidence.*
 
-3. **Scale and attachment traded off.** KKR's film reached a sixth of RCB's audience and produced the
+3. **Scale and attachment traded off.** KKR's film reached under a third of RCB's audience and produced the
    highest identity language (6.0% of comments), the highest legacy language (4.1%) and more than twice
    RCB's retention ratio. The film that travelled furthest held on to the least.
    *Interpretation, medium confidence: the four films differ in length, release date and promotion.*
@@ -205,7 +205,7 @@ commentable videos in its window, which depresses every Punjab figure, including
 | Quadrant | Film | Reading |
 | --- | --- | --- |
 | **High attention, mid affinity** | **RCB** (67 / 45) | Reached furthest, endorsed for memory, retained least per head |
-| Low attention, high affinity | **KKR** (2 / 63) | A small, dense, self-identifying audience |
+| Low attention, high affinity | **KKR** (2 / 63) | A small, dense, self-identifying audience: 10.0M views against RCB's 33.2M |
 | Mid / mid | Rajasthan (42 / 40) | A joke travelled; a club did not |
 | Mid / low | Punjab (35 / 34) | One player carried the film |
 
@@ -273,7 +273,7 @@ instructions to implement.
 | 1 | The film recruited 6,952 first-time commenters and retained 0.83% of them | **Publish the sequel beat within 7 days**, while the crowd is still addressable: the players' reaction video, which was the most-liked request on the film | Ship it; compare the 30-day return rate of film commenters with the 1.9% baseline here | Return rate above 4% |
 | 2 | Memory earns 7.9× its share of endorsement; AI earns 0.1× | **Spend the budget on what is remembered, not on what is generated.** One archival moment, licensed and real, is worth more than a minute of AI spectacle | A/B two cutdowns, one archival, one spectacle, as paid social | Saves and shares per 1,000 views |
 | 3 | 47% of comments are pure appreciation; 1.2% ask for anything | **Put one ask in every film.** A vote, a ballot, a prediction, a name to submit | Add a single end-card call to action with a tagged link | Click-through, and named sign-ups per million views |
-| 4 | KKR retains twice as well with a sixth of the reach, on identity language | **Treat reach and belonging as two briefs, not one.** One film for the algorithm, one series for the 12th Man Army | Run a members-only companion piece | Identity language share, and repeat viewing within the member cohort |
+| 4 | KKR retains twice as well with under a third of the reach, on identity language | **Treat reach and belonging as two briefs, not one.** One film for the algorithm, one series for the 12th Man Army | Run a members-only companion piece | Identity language share, and repeat viewing within the member cohort |
 | 5 | Instagram carried 80% of the reach and the thinnest conversation | **Stop reporting a blended engagement rate.** Report reach from Instagram and depth from YouTube separately | Split the campaign dashboard by platform role | Decisions changed by the split |
 | 6 | The women's team holds 20.9% of channel views and 0.5% of the film's comments | **Give the WPL side its own film,** not 25 seconds at the end of the men's | Produce it before WPL 2027 | Comment volume per view against the men's film |
 
