@@ -58,6 +58,13 @@
 .mp-team{display:inline-flex;align-items:center;gap:9px;font-weight:600}
 .mp-team img{width:26px;height:32px;object-fit:contain}
 .mp-key{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0 0 8px;font-size:13px;color:var(--mute)}
+.mp-defs{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));margin:14px 0 0}
+.mp-defs>div{border-left:3px solid var(--line);padding-left:13px}
+.mp-defs>div:first-child{border-left-color:var(--grey)}
+.mp-defs>div:last-child{border-left-color:var(--red)}
+.mp-defs b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.mp-defs span{display:block;font-size:14px;margin-top:3px;max-width:46ch}
+.mp-card p.mp-note:last-child{margin-bottom:0}
 .mp-key i{display:inline-block;width:11px;height:11px;margin-right:6px;border-radius:2px}
 .mp select{font:inherit;color:var(--ink);background:#fff;border:1px solid var(--grey);border-radius:6px;padding:4px 8px}
 .mp-foot{padding:0 22px;font-size:13px;color:var(--mute)}
@@ -129,7 +136,13 @@
 </section>
 
 <section class="mp-page" id="affinity" role="tabpanel" aria-labelledby="tab-affinity" hidden>
-<div class="mp-card" id="card-aa-intro"><h2>A campaign can win the algorithm without winning the consumer</h2><p class="mp-note">Attention is what a campaign collects: views, reach, first engagement. Affinity is what a brand keeps: identification, memory, advocacy, people who come back. These pages read affinity from public behaviour and language only. They are affinity signals, never a measured brand score. Comment data collected 31 December 2026.</p></div>
+<div class="mp-card" id="card-aa-intro"><h2>A campaign can win the algorithm without winning the consumer</h2>
+<p>Mission 3PEAT reached further than any rival film released that fortnight. This page asks what the attention turned into.</p>
+<div class="mp-defs">
+<div><b>Attention</b><span>Notice. Reach, views, impressions and the first engagement.</span></div>
+<div><b>Affinity</b><span>Care. Identification, memory, advocacy and sustained interest.</span></div>
+</div>
+<p class="mp-note" style="margin-top:14px">Both are read from public behaviour and language only, so they are affinity signals and never a measured brand score. Comment data collected 31 December 2026.</p></div>
 <div class="mp-grid">
 <div class="mp-card" id="kpi-new"><span class="mp-lab">RCB film commenters who had never commented on the channel</span><span class="mp-big" data-draw="k-new" data-source="cohorts">—</span></div>
 <div class="mp-card" id="kpi-ret"><span class="mp-lab">Of those, came back within 11 days</span><span class="mp-big" data-draw="k-ret" data-source="cohorts">—</span></div>
