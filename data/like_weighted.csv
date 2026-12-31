@@ -1,0 +1,65 @@
+platform,team,label,comment_share,like_share,lift
+YouTube,RCB,The club's past,3.5,27.7,7.88
+YouTube,RCB,Identity,5.3,6.4,1.2
+YouTube,RCB,Craft,12.6,39.3,3.13
+YouTube,RCB,Celebrity,14.6,27.5,1.88
+YouTube,RCB,Chant,11.4,3.0,0.27
+YouTube,RCB,AI,5.5,0.8,0.15
+YouTube,RCB,Humour,7.9,24.9,3.16
+YouTube,RCB,Advocacy,1.1,7.1,6.79
+YouTube,Punjab Kings,The club's past,1.8,0.9,0.47
+YouTube,Punjab Kings,Identity,1.9,1.7,0.89
+YouTube,Punjab Kings,Craft,9.7,11.5,1.18
+YouTube,Punjab Kings,Celebrity,24.9,53.4,2.14
+YouTube,Punjab Kings,Chant,1.1,2.3,2.08
+YouTube,Punjab Kings,AI,2.9,3.4,1.15
+YouTube,Punjab Kings,Humour,9.4,6.8,0.72
+YouTube,Punjab Kings,Advocacy,1.6,2.6,1.62
+YouTube,Rajasthan Royals,The club's past,1.0,2.2,2.31
+YouTube,Rajasthan Royals,Identity,3.6,16.7,4.64
+YouTube,Rajasthan Royals,Craft,8.0,32.4,4.05
+YouTube,Rajasthan Royals,Celebrity,19.7,31.4,1.59
+YouTube,Rajasthan Royals,Chant,1.6,1.5,0.94
+YouTube,Rajasthan Royals,AI,5.9,0.7,0.11
+YouTube,Rajasthan Royals,Humour,28.5,36.4,1.28
+YouTube,Rajasthan Royals,Advocacy,2.8,29.4,10.38
+YouTube,KKR,The club's past,4.1,2.8,0.69
+YouTube,KKR,Identity,6.0,1.2,0.19
+YouTube,KKR,Craft,10.8,22.7,2.1
+YouTube,KKR,Celebrity,16.8,31.9,1.9
+YouTube,KKR,Chant,7.3,35.9,4.93
+YouTube,KKR,AI,5.0,5.3,1.06
+YouTube,KKR,Humour,14.6,8.0,0.55
+YouTube,KKR,Advocacy,0.7,0.1,0.08
+Instagram,RCB,The club's past,4.2,7.2,1.7
+Instagram,RCB,Identity,3.1,1.3,0.43
+Instagram,RCB,Craft,7.0,16.8,2.4
+Instagram,RCB,Celebrity,12.9,15.5,1.2
+Instagram,RCB,Chant,12.6,2.2,0.18
+Instagram,RCB,AI,0.3,1.7,6.19
+Instagram,RCB,Humour,3.1,7.6,2.46
+Instagram,RCB,Advocacy,2.5,1.1,0.45
+Instagram,Punjab Kings,The club's past,1.9,0.0,0.0
+Instagram,Punjab Kings,Identity,1.9,0.1,0.07
+Instagram,Punjab Kings,Craft,12.5,5.2,0.42
+Instagram,Punjab Kings,Celebrity,41.3,51.8,1.25
+Instagram,Punjab Kings,Chant,0.0,0.0,0.0
+Instagram,Punjab Kings,AI,1.0,0.0,0.0
+Instagram,Punjab Kings,Humour,9.6,22.4,2.33
+Instagram,Punjab Kings,Advocacy,0.0,0.0,0.0
+Instagram,Rajasthan Royals,The club's past,0.7,1.5,2.21
+Instagram,Rajasthan Royals,Identity,1.3,1.5,1.14
+Instagram,Rajasthan Royals,Craft,14.1,6.3,0.45
+Instagram,Rajasthan Royals,Celebrity,12.8,10.8,0.85
+Instagram,Rajasthan Royals,Chant,2.7,0.0,0.0
+Instagram,Rajasthan Royals,AI,0.0,0.0,0.0
+Instagram,Rajasthan Royals,Humour,32.2,46.2,1.43
+Instagram,Rajasthan Royals,Advocacy,3.4,0.1,0.03
+Instagram,KKR,The club's past,0.0,0.0,0.0
+Instagram,KKR,Identity,10.8,1.4,0.13
+Instagram,KKR,Craft,30.0,50.7,1.69
+Instagram,KKR,Celebrity,6.9,1.4,0.2
+Instagram,KKR,Chant,5.4,0.0,0.01
+Instagram,KKR,AI,0.0,0.0,0.0
+Instagram,KKR,Humour,0.8,0.4,0.58
+Instagram,KKR,Advocacy,1.5,1.0,0.63
