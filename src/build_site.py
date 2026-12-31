@@ -15,7 +15,9 @@ TABLES = {"scorecard": "scorecard", "instagram": "instagram_scorecard", "platfor
           "views_tracker": "views_tracker", "comment_curve": "comment_curve", "reach": "reach_timepoints",
           "creative_scores": "creative_scores", "scenes": "scene_mentions", "titles": "titles",
           "women_channel": "women_channel", "themes": "themes", "sentiment": "sentiment", "ai_stance": "ai_stance",
-          "brands": "brand_cases", "opportunities": "opportunities"}
+          "brands": "brand_cases", "opportunities": "opportunities", "aa": "attention_affinity",
+          "cohorts": "cohort_return", "journey": "journey", "fanvids": "fan_videos", "drivers": "drivers",
+          "audit": "audit_agreement_random"}
 SHELL = """<!doctype html>
 <html lang="en">
 <head>

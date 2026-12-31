@@ -36,3 +36,29 @@ All counts are a snapshot from 26 December 2026. Rates are percentages.
 | Engagement rate | (Likes + comments) / views × 100 |
 | Share rate | Shares / views × 100 |
 | Views per subscriber or follower | Views / audience size |
+
+## Attention vs affinity study, 31 December 2026
+
+| File | One row per | Contents |
+| --- | --- | --- |
+| `attention_affinity.csv` | Film | Attention and affinity components and the two relative indices |
+| `cohort_return.csv` | Film and group | Commenters by group, how many returned, and the ratio to that channel's regulars |
+| `cohort_mix.csv` | Film | Known and first-seen commenters, and how much the channel published afterwards |
+| `drivers.csv` | Platform, film and label | Share of a film's own comments carrying each coded label |
+| `journey.csv` | Stage | The five-stage journey, what is observable and what is missing |
+| `fan_videos.csv` | Film | Fan uploads referencing each film, official channels removed |
+| `fan_videos_raw.csv` | Video | The search results behind it |
+| `rcb_uploads.csv` | Video | RCB's 400 most recent uploads, used to build the before and after windows |
+| `instagram_sample.csv` | Film | How many Instagram comments were loaded and how many carry text |
+| `hand_codes.csv` | Field | The comment ids hand-coded as positive, by field |
+| `hand_shares_random.csv`, `hand_shares_top.csv` | Film | Hand-coded shares, random and most-liked strata |
+| `audit_agreement.csv`, `audit_agreement_random.csv` | Field | Agreement between the machine coding and the hand coding |
+
+### Definitions
+
+| Term | Meaning |
+| --- | --- |
+| Known | Commented on that channel in the six months before the film |
+| Unseen | Did not. A ceiling on new fans, not a count of them |
+| Returned | Commented on a video the channel published after the film, within 11 days of release |
+| vs regulars | A group's return rate divided by that channel's recent commenters' return rate |

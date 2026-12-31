@@ -66,7 +66,7 @@
 </style>
 <div class="mp">
 <header class="mp-hero">
-<div class="mp-top"><img class="mp-crest" src="assets/rcb.webp" alt="Royal Challengers Bengaluru logo"><div><h1 id="title">Mission 3PEAT</h1><p>How RCB's AI film performed, what fans said about it, and how it compares with three rival team films. Data collected on 26 December 2026.</p></div><img class="mp-ipl" src="assets/ipl.webp" alt="Indian Premier League logo"></div>
+<div class="mp-top"><img class="mp-crest" src="assets/rcb.webp" alt="Royal Challengers Bengaluru logo"><div><h1 id="title">Mission 3PEAT</h1><p>How RCB's AI film performed, what fans said about it, and how it compares with three rival team films. Campaign data collected on 26 December 2026; the attention and affinity page uses comment data from 31 December 2026.</p></div><img class="mp-ipl" src="assets/ipl.webp" alt="Indian Premier League logo"></div>
 <div class="mp-score"><div><span class="mp-big" data-draw="v-ig" data-source="instagram" data-field="views" data-where="team=RCB">—</span><span class="mp-lab">Instagram views</span></div><div><span class="mp-big" data-draw="v-views" data-source="scorecard" data-field="views" data-where="team=RCB">—</span><span class="mp-lab">YouTube views</span></div><div><span class="mp-big" data-draw="v-er" data-source="scorecard" data-field="engagement_rate" data-where="team=RCB">—</span><span class="mp-lab">YouTube engagement, 1st of 4 films</span></div><div><span class="mp-big" data-draw="v-ig-er" data-source="instagram" data-field="engagement_rate" data-where="team=RCB">—</span><span class="mp-lab">Instagram engagement, 3rd of 4 films</span></div></div>
 </header>
 <div class="mp-tabs" role="tablist" aria-label="Pages">
@@ -74,6 +74,7 @@
 <button class="mp-tab" role="tab" id="tab-creative" data-page="creative" aria-controls="creative" aria-selected="false">Creative performance</button>
 <button class="mp-tab" role="tab" id="tab-conversations" data-page="conversations" aria-controls="conversations" aria-selected="false">Consumer conversations</button>
 <button class="mp-tab" role="tab" id="tab-benchmarks" data-page="benchmarks" aria-controls="benchmarks" aria-selected="false">Competitive benchmarks</button>
+<button class="mp-tab" role="tab" id="tab-affinity" data-page="affinity" aria-controls="affinity" aria-selected="false">Attention vs affinity</button>
 </div>
 
 <section class="mp-page" id="overview" role="tabpanel" aria-labelledby="tab-overview">
@@ -126,11 +127,30 @@
 <div class="mp-card" id="card-brands"><h2>AI advertising beyond cricket</h2><p class="mp-note">Results come from different sources and are not directly comparable.</p><div class="mp-scroll"><table data-source="brands" data-row-key="brand"><thead><tr><th data-field="brand">Brand</th><th data-field="format">How AI was used</th><th data-field="result">Result</th><th data-field="lesson">Lesson</th></tr></thead><tbody data-draw="t-brands"></tbody></table></div></div>
 <div class="mp-card" id="card-opps"><h2>Opportunities for RCB</h2><p class="mp-note">Rated 1 (low) to 3 (high) by judgement, in priority order.</p><div class="mp-scroll"><table data-source="opportunities" data-row-key="action"><thead><tr><th data-field="action">Action</th><th class="mp-n" data-field="evidence">Evidence</th><th class="mp-n" data-field="impact">Impact</th><th class="mp-n" data-field="effort">Effort</th></tr></thead><tbody data-draw="t-opps"></tbody></table></div></div>
 </section>
+
+<section class="mp-page" id="affinity" role="tabpanel" aria-labelledby="tab-affinity" hidden>
+<div class="mp-card" id="card-aa-intro"><h2>A campaign can win the algorithm without winning the consumer</h2><p class="mp-note">Attention is what a campaign collects: views, reach, first engagement. Affinity is what a brand keeps: identification, memory, advocacy, people who come back. These pages read affinity from public behaviour and language only. They are affinity signals, never a measured brand score. Comment data collected 31 December 2026.</p></div>
+<div class="mp-grid">
+<div class="mp-card" id="kpi-new"><span class="mp-lab">RCB film commenters who had never commented on the channel</span><span class="mp-big" data-draw="k-new" data-source="cohorts">—</span></div>
+<div class="mp-card" id="kpi-ret"><span class="mp-lab">Of those, came back within 11 days</span><span class="mp-big" data-draw="k-ret" data-source="cohorts">—</span></div>
+<div class="mp-card" id="kpi-reg"><span class="mp-lab">RCB's own regulars who came back</span><span class="mp-big" data-draw="k-reg" data-source="cohorts">—</span></div>
+<div class="mp-card" id="kpi-legacy"><span class="mp-lab">Share of RCB comment likes won by comments about the club's past</span><span class="mp-big" data-draw="k-legacy">27.7%</span></div>
+</div>
+<div class="mp-card" id="card-map" data-embeddable><h2>The attention–affinity map</h2><p class="mp-note">Relative positions of the four films, 0 to 100 on each axis. Attention combines views, views per follower and YouTube engagement rate. Affinity combines identity and legacy language, advocacy, Instagram share rate and the return ratio. The scales rank these four films against each other and mean nothing on their own.</p><div class="mp-chart" data-draw="map" data-source="aa"></div></div>
+<div class="mp-card" id="card-return" data-embeddable><h2>Did the crowd come back?</h2><p class="mp-note">Return rate of each film's commenters divided by the return rate of that channel's own recent commenters. 1.0 would mean the film's crowd behaves like the channel's regulars. Every film is below it.</p><div class="mp-chart" data-draw="return"></div></div>
+<div class="mp-card" id="card-drivers" data-embeddable><h2>What drew attention, and what showed affinity</h2><p class="mp-note" data-draw="drivers-note"></p>
+<label class="mp-lab" for="aa-pick">Film</label> <select id="aa-pick" data-draw="aa-pick" data-source="drivers"></select>
+<div class="mp-chart" data-draw="drivers" data-source="drivers"></div></div>
+<div class="mp-card" id="card-cohorts"><h2>Who commented, and who returned</h2><p class="mp-note">Known: had commented on that channel in the six months before the film. Unseen: had not, which is a ceiling on new fans, not a count of them. Commenting is a minority behaviour, so not returning is not evidence of indifference.</p><div class="mp-scroll"><table data-source="cohorts" data-row-key="team"><thead><tr><th data-field="team">Team</th><th data-field="cohort">Group</th><th class="mp-n" data-field="people">People</th><th class="mp-n" data-field="returned">Returned</th><th class="mp-n" data-field="return_rate">Return rate, %</th><th class="mp-n" data-field="vs_control">vs regulars</th></tr></thead><tbody data-draw="t-cohorts"></tbody></table></div></div>
+<div class="mp-card" id="card-journey"><h2>From exposure to commercial action</h2><p class="mp-note">The last stage is the one that pays for the campaign, and it is the one no public data can see.</p><div class="mp-scroll"><table data-source="journey" data-row-key="stage"><thead><tr><th data-field="stage">Stage</th><th data-field="measure">What it measures</th><th data-field="rcb">RCB, observed</th><th data-field="gap">What is missing</th></tr></thead><tbody data-draw="t-journey"></tbody></table></div></div>
+<div class="mp-card" id="card-fan"><h2>Fan uploads referencing each film</h2><p class="mp-note">YouTube search, official channels removed. RCB's and Rajasthan's searches hit the result cap, so their counts are floors. A weak measure, shown because the direction is clear.</p><div class="mp-scroll"><table data-source="fanvids" data-row-key="team"><thead><tr><th data-field="team">Team</th><th class="mp-n" data-field="fan_videos">Uploads</th><th class="mp-n" data-field="channels">Channels</th><th class="mp-n" data-field="total_views">Views</th></tr></thead><tbody data-draw="t-fan"></tbody></table></div></div>
+<div class="mp-card" id="card-audit"><h2>How far the coding can be trusted</h2><p class="mp-note">240 comments were hand-coded. The rules were revised on the 80 most-liked, then tested on the 160 random ones shown here. Kappa above 0.7 is treated as usable; below it, the figure is reported as a floor.</p><div class="mp-scroll"><table data-source="audit" data-row-key="field"><thead><tr><th data-field="field">Field</th><th class="mp-n" data-field="agreement">Agreement, %</th><th class="mp-n" data-field="kappa">Kappa</th><th class="mp-n" data-field="precision">Precision, %</th><th class="mp-n" data-field="recall">Recall, %</th></tr></thead><tbody data-draw="t-audit"></tbody></table></div></div>
+</section>
 <p class="mp-foot">Independent portfolio project, not affiliated with or endorsed by RCB, the IPL or any team. Logos belong to their owners and are used only to identify each team.</p>
 </div>
 </main>
 <script type="module">
-const tables = ['scorecard', 'instagram', 'platforms', 'views_tracker', 'comment_curve', 'reach', 'creative_scores', 'scenes', 'titles', 'women_channel', 'themes', 'sentiment', 'ai_stance', 'brands', 'opportunities'];
+const tables = ['scorecard', 'instagram', 'platforms', 'views_tracker', 'comment_curve', 'reach', 'creative_scores', 'scenes', 'titles', 'women_channel', 'themes', 'sentiment', 'ai_stance', 'brands', 'opportunities', 'aa', 'cohorts', 'journey', 'fanvids', 'drivers', 'audit'];
 const loaded = Object.fromEntries(await Promise.all(tables.map(async (id) => {
   try { return [id, { status: 'ok', data: await d3.csv(`data/${id}.csv`) }]; }
   catch { return [id, { status: 'error', data: [] }]; }
@@ -327,6 +347,69 @@ table('t-baseline', 'scorecard', [['team'], ['engagement_rate', d3.format('.1f')
 table('t-films', 'scorecard', [['team'], ['views', nf], ['likes', nf], ['comments', nf], ['days_live', d3.format('.1f')], ['seconds', nf]]);
 table('t-brands', 'brands', [['brand'], ['format'], ['result'], ['lesson']]);
 table('t-opps', 'opportunities', [['action'], ['evidence', nf], ['impact', nf], ['effort', nf]]);
+
+const AA_LABEL = { RCB: 'RCB', 'Punjab Kings': 'Punjab', 'Rajasthan Royals': 'Rajasthan', KKR: 'KKR' };
+function cohortRow(team, cohort) {
+  return (rowsOf('cohorts') || []).find((d) => d.team === team && d.cohort === cohort);
+}
+dash.draw('k-new', (el) => { const r = cohortRow('RCB', 'unseen'), f = cohortRow('RCB', 'film');
+  el.textContent = r && f ? d3.format('.1f')(100 * r.people / f.people) + '%' : '—'; });
+dash.draw('k-ret', (el) => { const r = cohortRow('RCB', 'unseen'); el.textContent = r ? r.return_rate + '%' : '—'; });
+dash.draw('k-reg', (el) => { const r = cohortRow('RCB', 'control'); el.textContent = r ? r.return_rate + '%' : '—'; });
+dash.draw('k-legacy', () => {});
+dash.draw('map', (el) => {
+  const r = rowsOf('aa'); if (!r) return fail(el, 'aa');
+  el.replaceChildren();
+  const W = el.clientWidth || 340, H = Math.min(380, Math.max(280, W * 0.72)), m = { l: 48, r: 22, t: 16, b: 42 };
+  const x = d3.scaleLinear([0, 100], [m.l, W - m.r]), y = d3.scaleLinear([0, 100], [H - m.b, m.t]);
+  const svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+    .attr('aria-label', r.map((d) => `${d.team}: attention ${d.attention_index}, affinity ${d.affinity_index}`).join('; '));
+  [25, 50, 75].forEach((t) => {
+    svg.append('line').attr('x1', x(t)).attr('x2', x(t)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', t === 50 ? '#d8cfc6' : '#ece5de');
+    svg.append('line').attr('y1', y(t)).attr('y2', y(t)).attr('x1', m.l).attr('x2', W - m.r).style('stroke', t === 50 ? '#d8cfc6' : '#ece5de');
+  });
+  [[0, 'Attention'], [1, 'Affinity signals']].forEach(([i, lab]) => {
+    if (i === 0) svg.append('text').attr('class', 'mp-q').attr('x', W - m.r).attr('y', H - 8).attr('text-anchor', 'end').text(lab + ' →');
+    else svg.append('text').attr('class', 'mp-q').attr('transform', `translate(12,${m.t + 4}) rotate(-90)`).attr('text-anchor', 'end').text('← ' + lab);
+  });
+  [0, 50, 100].forEach((t) => {
+    svg.append('text').attr('class', 'mp-q').attr('x', x(t)).attr('y', H - 24).attr('text-anchor', 'middle').text(t);
+    svg.append('text').attr('class', 'mp-q').attr('x', m.l - 8).attr('y', y(t) + 4).attr('text-anchor', 'end').text(t);
+  });
+  const tip = tipFor(el);
+  r.forEach((d) => {
+    const cx = x(+d.attention_index), cy = y(+d.affinity_index), t = TEAMS[d.team];
+    svg.append('circle').attr('cx', cx).attr('cy', cy).attr('r', 9).style('fill', teamColor(d.team)).style('opacity', 0.9)
+      .on('pointermove', (e) => tip.show(e, `${d.team}: attention ${d.attention_index}, affinity ${d.affinity_index}`)).on('pointerleave', tip.hide);
+    if (t) svg.append('image').attr('href', t.logo).attr('x', cx - 13).attr('y', cy - 42).attr('width', 26).attr('height', 30);
+    svg.append('text').attr('x', cx).attr('y', cy + 24).attr('text-anchor', 'middle').text(AA_LABEL[d.team] || d.team);
+  });
+});
+dash.draw('return', (el) => {
+  const r = rowsOf('cohorts'); if (!r) return fail(el, 'cohorts');
+  const rows = r.filter((d) => d.cohort === 'film').sort((a, b) => b.vs_control - a.vs_control);
+  hbars(el, rows, { label: (d) => d.team, series: [{ key: 'vs_control', name: '× the channel\u2019s regulars', color: (d) => teamColor(d.team) }], fmt: d3.format('.2f'), max: 1 });
+});
+let aaTeam = 'RCB';
+dash.draw('aa-pick', (sel) => {
+  const r = rowsOf('drivers') || [];
+  sel.replaceChildren(...[...new Set(r.map((d) => d.team))].map((t) => new Option(t)));
+  sel.value = aaTeam;
+  sel.onchange = () => { aaTeam = sel.value; ['drivers', 'drivers-note'].forEach((n) => dash.draw(n)); };
+});
+dash.draw('drivers-note', (el) => {
+  el.textContent = `Share of ${aaTeam}'s own YouTube comments carrying each label, %. A comment can carry several labels or none. Grey bars are what drew attention; coloured bars are signals of affinity. Identity and memory were tested at kappa 0.75 and 0.80; the rest are floors.`;
+});
+dash.draw('drivers', (el) => {
+  const r = rowsOf('drivers'); if (!r) return fail(el, 'drivers');
+  const mine = r.filter((d) => d.team === aaTeam && d.platform === 'YouTube')
+    .sort((a, b) => (a.group === b.group ? b.share - a.share : a.group === 'attention' ? -1 : 1));
+  hbars(el, mine, { label: (d) => d.label, series: [{ key: 'share', name: '%', color: (d) => (d.group === 'affinity' ? teamColor(aaTeam) : GREY) }], fmt: d3.format('.1f') });
+});
+table('t-cohorts', 'cohorts', [['team'], ['cohort'], ['people', nf], ['returned', nf], ['return_rate', d3.format('.2f')], ['vs_control', (v) => d3.format('.2f')(v) + '×']]);
+table('t-journey', 'journey', [['stage'], ['measure'], ['rcb'], ['gap']]);
+table('t-fan', 'fanvids', [['team'], ['fan_videos', nf], ['channels', nf], ['total_views', nf]]);
+table('t-audit', 'audit', [['field'], ['agreement', d3.format('.1f')], ['kappa', d3.format('.2f')], ['precision', d3.format('.1f')], ['recall', d3.format('.1f')]]);
 
 function open(id) {
   const pages = document.querySelectorAll('.mp-page');

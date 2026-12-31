@@ -4,6 +4,8 @@
 
 [**Open the live dashboard**](https://adithyaramachar.github.io/RCB_Marketing-Ad_3Peat/) · [Read the case study](report/case-study.md) · [Download the PDF](report/case-study.pdf)
 
+**Follow-up study:** [The attention–affinity gap](report/attention-affinity.md) — a campaign can win the algorithm without winning the consumer. 94.6% of the people who commented on RCB's film had never commented on the channel before, and 0.83% of them came back.
+
 ![Dashboard overview](report/images/dashboard-overview.png)
 
 ## The question
