@@ -56,3 +56,57 @@ Punjab's first test scored 71%. Its rules were revised, and the 80% comes from 1
 ## Privacy
 
 Usernames were never stored. Raw comments stay in a local folder that Git ignores. Published labels are keyed by a hash of the comment text.
+
+
+---
+
+# Follow-up study: attention vs affinity (31 December 2026)
+
+## Research questions
+
+1. What did people stop scrolling for, and is it the same thing they endorsed?
+2. Which signals in public behaviour and language indicate affinity rather than approval?
+3. Where does each film sit on attention against affinity signals?
+4. What can and cannot be measured along the journey from exposure to commercial action?
+5. What should a brand do differently as a result?
+
+## Sources
+
+| Source | Used for | How it was collected |
+| --- | --- | --- |
+| YouTube Data API | 12,215 comments on four films, each with a salted hash of the commenter's channel id | `src/collect_affinity.py`, 31 December 2026 |
+| YouTube Data API | 16,602 comments on 371 RCB videos before the film, 1,173 on 26 after; the same for three rival channels | `src/collect_affinity.py` |
+| YouTube search | 475 videos referencing the four films | `src/collect_affinity.py fan` |
+| Instagram | 1,256 comments loaded by scrolling the four public reels in a signed-in browser; 739 with readable text kept | By hand, 31 December 2026 |
+
+No survey and no interviews were run, so no claim is made about viewers who did not write anything.
+
+## Coding frame
+
+Five fields, multi-label, applied by rules in `src/code_comments.py`: motivation, brand relationship,
+behaviour, memory and confidence. Transliterated Kannada, Hindi, Punjabi and Bengali markers are included.
+Original text is kept. The campaign chant is coded separately from identity, because repeating a call to
+action is not the same as claiming membership.
+
+## Agreement test
+
+240 comments were hand-coded by one analyst: the 20 most-liked and 40 random for each film. The rules were
+revised once using only the most-liked half, then tested on the 160 random comments held out from that
+revision. Results are in `data/audit_agreement_random.csv`. Identity, memory and celebrity reached kappa
+0.73 to 0.80 and their machine figures are used. Craft and the overall affinity judgement reached 0.52 and
+0.54, so those machine figures are reported as floors and the hand-coded shares are quoted beside them.
+
+One analyst coded the sample, so this is a consistency test rather than an inter-rater test.
+
+## Privacy
+
+Commenter identity is stored only as a salted hash of the channel id, in `private/`, which is not published.
+Display names, profile links and raw comment text stay out of this repository.
+
+## Known limits
+
+1. Commenting is a minority behaviour: about one viewer in 800 commented on RCB's film.
+2. "Unseen" is a ceiling on new fans, not an estimate of them.
+3. The return window is 11 days and contains no second campaign event.
+4. The four films differ in length, release date and promotion, and paid spend is not public.
+5. The two indices are relative to these four films only.

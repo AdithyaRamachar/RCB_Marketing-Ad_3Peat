@@ -1,0 +1,6 @@
+field,hand_positives,machine_positives,agreement,kappa,precision,recall
+Identity,31,29,93.3,0.7,75.9,71.0
+Craft appreciation,68,40,86.7,0.63,95.0,55.9
+Celebrity,68,58,90.0,0.74,87.9,75.0
+Memory,45,54,92.9,0.78,75.9,91.1
+"Affinity, overall",54,53,82.9,0.51,62.3,61.1

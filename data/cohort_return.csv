@@ -1,0 +1,17 @@
+team,cohort,people,returned,return_rate,vs_control
+RCB,film,7352,136,1.85,0.31
+RCB,known,400,78,19.5,3.24
+RCB,unseen,6952,58,0.83,0.14
+RCB,control,1794,108,6.02,1.0
+Punjab Kings,film,1907,29,1.52,0.29
+Punjab Kings,known,168,22,13.1,2.5
+Punjab Kings,unseen,1739,7,0.4,0.08
+Punjab Kings,control,324,17,5.25,1.0
+Rajasthan Royals,film,1447,51,3.52,0.51
+Rajasthan Royals,known,243,40,16.46,2.36
+Rajasthan Royals,unseen,1204,11,0.91,0.13
+Rajasthan Royals,control,1205,84,6.97,1.0
+KKR,film,499,45,9.02,0.67
+KKR,known,66,26,39.39,2.91
+KKR,unseen,433,19,4.39,0.32
+KKR,control,731,99,13.54,1.0
