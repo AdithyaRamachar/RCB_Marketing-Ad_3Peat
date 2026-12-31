@@ -174,9 +174,13 @@ Worked examples, in the audience's own words:
 | *"I want a reaction video of the players"* | Participation | Asks the brand for the next thing |
 | *"AI hai kya garib log hai yar"* | AI curiosity, negative | Rejects the method, says nothing about the club |
 
-**The finding that matters: 24.8% of RCB's comments are appreciation and nothing else — no team, no
-player, no memory, no request — and 1.2% ask the club for anything.**
-A film can be loved and still leave the audience with nothing to do.
+**The finding that matters: 24.2% of RCB's comments are appreciation and nothing else — no team, no
+player, no memory, no request. 47% carry appreciation at all, and only 1.2% ask the club for anything.**
+
+That last figure has to be read carefully. The audience was not inert: 11.4% of them chanted some version
+of 3PEAT, and 67 of them made videos about it. They found something to do with the film. What they did not
+find was anything the club had built to receive it, because there was no hashtag, no pinned comment and no
+destination. The film was loved, the audience acted, and none of that action was collected.
 
 ---
 
@@ -362,7 +366,7 @@ instructions to implement.
 | --- | --- | --- | --- | --- |
 | 1 | The film recruited 6,952 first-time commenters and retained 0.83% of them | **Publish the sequel beat within 7 days**, while the crowd is still addressable: the players' reaction video, which was the most-liked request on the film | Ship it; compare the 30-day return rate of film commenters with the 1.9% baseline here | Return rate above 4% |
 | 2 | Memory earns 7.9× its share of endorsement; AI earns 0.1× | **Spend the budget on what is remembered, not on what is generated.** One archival moment, licensed and real, is worth more than a minute of AI spectacle | A/B two cutdowns, one archival, one spectacle, as paid social | Saves and shares per 1,000 views |
-| 3 | 47% of comments are pure appreciation; 1.2% ask for anything | **Put one ask in every film.** A vote, a ballot, a prediction, a name to submit | Add a single end-card call to action with a tagged link | Click-through, and named sign-ups per million views |
+| 3 | 24.2% of comments are appreciation and nothing else; fans chant the campaign word in 11.4% of them, with nothing to attach it to | **Give the chant somewhere to land.** A hashtag, a pinned comment, a vote or a ballot, so the language fans are already using becomes something the club can count | Add a single end-card call to action with a tagged link | Click-through, and named sign-ups per million views |
 | 4 | KKR retains twice as well with under a third of the reach, on identity language | **Treat reach and belonging as two briefs, not one.** One film for the algorithm, one series for the 12th Man Army | Run a members-only companion piece | Identity language share, and repeat viewing within the member cohort |
 | 5 | Instagram carried 80% of the reach and the thinnest conversation | **Stop reporting a blended engagement rate.** Report reach from Instagram and depth from YouTube separately | Split the campaign dashboard by platform role | Decisions changed by the split |
 | 6 | The women's team holds 20.9% of channel views and 0.5% of the film's comments | **Give the WPL side its own film,** not 25 seconds at the end of the men's | Produce it before WPL 2027 | Comment volume per view against the men's film |
