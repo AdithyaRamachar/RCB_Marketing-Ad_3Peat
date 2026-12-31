@@ -17,6 +17,7 @@ coded = pd.read_csv(ROOT / "private/coded_youtube.csv")
 ret = pd.read_csv(ROOT / "data/cohort_return.csv")
 mix = pd.read_csv(ROOT / "data/cohort_mix.csv").set_index("team")
 curve = pd.read_csv(ROOT / "data/reach_timepoints.csv")
+cta = pd.read_csv(ROOT / "data/cta_uptake.csv").set_index("team")
 
 share = coded.groupby("team")[[c for c in coded.columns if ":" in c]].mean().mul(100)
 adv = share["behaviour:advocacy"] + share["behaviour:participation"]
@@ -38,6 +39,11 @@ for t in TEAMS:
         ig_share_rate=ig.loc[t, "share_rate"],
         first_time_share=mix.loc[t, "unseen_share"],
         return_vs_control=rr.loc[t],
+        cta_uptake=cta.loc[t, "uptake"],
+        cta_known_adopt=cta.loc[t, "known_adopt_rate"],
+        cta_unseen_adopt=cta.loc[t, "unseen_adopt_rate"],
+        cta_carry_lift=round(cta.loc[t, "carry_rate"] / cta.loc[t, "baseline_rate"], 2)
+        if cta.loc[t, "baseline_rate"] else None,
     ))
 m = pd.DataFrame(rows).set_index("team")
 
@@ -47,12 +53,16 @@ def norm(col):
 
 
 m["attention_index"] = ((norm(m.views_total) + norm(m.views_per_follower) + norm(m.yt_engagement)) / 3).round(0)
-m["affinity_index"] = ((norm(m.identity_share) + norm(m.legacy_share) + norm(m.advocacy_share)
-                        + norm(m.ig_share_rate) + norm(m.return_vs_control)) / 5).round(0)
+# Five original components, then the same five plus campaign-language uptake. Both are kept so the
+# effect of the new component is visible rather than folded in silently.
+five = (norm(m.identity_share) + norm(m.legacy_share) + norm(m.advocacy_share)
+        + norm(m.ig_share_rate) + norm(m.return_vs_control))
+m["affinity_index_5"] = (five / 5).round(0)
+m["affinity_index"] = ((five + norm(m.cta_uptake)) / 6).round(0)
 m.round(2).to_csv(ROOT / "data/attention_affinity.csv")
-print(m[["views_total", "views_per_follower", "yt_engagement", "identity_share", "legacy_share",
-         "advocacy_share", "ig_share_rate", "first_time_share", "return_vs_control",
-         "attention_index", "affinity_index"]].to_string())
+print(m[["views_total", "identity_share", "legacy_share", "advocacy_share", "ig_share_rate",
+         "first_time_share", "return_vs_control", "cta_uptake", "cta_known_adopt", "cta_unseen_adopt",
+         "attention_index", "affinity_index_5", "affinity_index"]].to_string())
 
 journey = pd.DataFrame([
     dict(stage="1 Exposure", measure="Views across YouTube, Instagram and X",
@@ -61,10 +71,13 @@ journey = pd.DataFrame([
          rcb="7.8% on Instagram, 3.8% on YouTube", available="yes", gap="Watch-through and completion are not public"),
     dict(stage="3 Emotional resonance", measure="Identity, memory and legacy language in comments",
          rcb="5.3% identity, 3.5% legacy", available="partly", gap="Only the minority who comment; no survey of viewers"),
-    dict(stage="4 Advocacy", measure="Shares, fan uploads, people who come back",
+    dict(stage="4 Participation", measure="Using the campaign's own words in public",
+         rcb="11.4% of commenters, 90.5% of them first-timers", available="partly",
+         gap="Only comments and video titles; private use and other platforms are invisible"),
+    dict(stage="5 Advocacy", measure="Shares, fan uploads, people who come back",
          rcb="1.71% share rate, 1.9% of commenters returned", available="partly",
          gap="Private shares are invisible; fan uploads cannot be counted cleanly"),
-    dict(stage="5 Commercial action", measure="Tickets, merchandise, memberships, subscriptions",
+    dict(stage="6 Commercial action", measure="Tickets, merchandise, memberships, subscriptions",
          rcb="not observable", available="no",
          gap="Needs club data: store traffic, ticket registrations, app installs, membership sign-ups"),
 ])

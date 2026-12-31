@@ -22,11 +22,12 @@ into observable attachment than the smallest of them.**
 | | RCB | Punjab Kings | Rajasthan Royals | KKR |
 | --- | --- | --- | --- | --- |
 | **Attention index** (0–100, relative) | **67** | 35 | 42 | 2 |
-| **Affinity signal index** (0–100, relative) | 45 | 34 | 40 | **63** |
+| **Affinity signal index** (0–100, relative) | 54 | 28 | 35 | **56** |
 | Film commenters who had never commented on that channel before | **94.6%** | 91.2% | 83.2% | 86.8% |
 | Film commenters who came back, against the channel's own regulars | **0.31×** | 0.29× | 0.51× | **0.67×** |
+| Film commenters who used the words the club promoted | **11.4%** | 0.1% | 1.6% | 2.8% |
 
-Four findings carry the study.
+Five findings carry the study.
 
 1. **The crowd was almost entirely new, and almost none of it stayed.** 94.6% of the 7,352 people who
    commented on RCB's film had not commented on an RCB video in the previous six months. In the eleven days
@@ -47,6 +48,13 @@ Four findings carry the study.
 4. **Nobody built a reason to come back.** All four films score between 0.29× and 0.67× on retention, and
    advocacy and participation language sits between 1.9% and 4.0% everywhere. This is not an RCB failure.
    It is a category-wide gap, and therefore a category-wide opportunity. *Interpretation, medium confidence.*
+
+5. **The one thing RCB did convert was language.** The film named the ambition, and the name spread.
+   "3PEAT" appeared in 0.17% of RCB's channel comments in the six months before the film and 7.6% of them
+   in the eleven days after, on videos with nothing to do with the campaign. 11.4% of the film's commenters
+   used it, and 45% of those fused it with the club's own chant: *"From Ee Sala Cup Namde to 3PEAT
+   NAMDE"*. No rival film moved its audience's vocabulary at all. *Fact for the counts, interpretation for
+   the cause: the third-title story was live anyway and the film cannot be separated from it.*
 
 **The commercial implication.** For a club, a film like this is a recruitment event, not a relationship
 event. It is worth making, and it is worth instrumenting: the 33 million views are only valuable if
@@ -204,15 +212,17 @@ commentable videos in its window, which depresses every Punjab figure, including
 
 | Quadrant | Film | Reading |
 | --- | --- | --- |
-| **High attention, mid affinity** | **RCB** (67 / 45) | Reached furthest, endorsed for memory, retained least per head |
-| Low attention, high affinity | **KKR** (2 / 63) | A small, dense, self-identifying audience: 10.0M views against RCB's 33.2M |
-| Mid / mid | Rajasthan (42 / 40) | A joke travelled; a club did not |
-| Mid / low | Punjab (35 / 34) | One player carried the film |
+| **High attention, mid affinity** | **RCB** (67 / 54) | Reached furthest, endorsed for memory, retained least per head, moved the vocabulary |
+| Low attention, high affinity | **KKR** (2 / 56) | A small, dense, self-identifying audience: 10.0M views against RCB's 33.2M |
+| Mid / mid | Rajasthan (42 / 35) | A joke travelled; a club did not |
+| Mid / low | Punjab (35 / 28) | One player carried the film |
 
 The indices are **relative positions among these four films**, each a 0–100 min–max scale, not scores a
 brand can track over time. Attention combines total views, views per follower and YouTube engagement rate.
 Affinity combines identity language, legacy language, advocacy and participation language, Instagram share
-rate and the retention ratio.
+rate, the retention ratio and uptake of the club's promoted words. On the first five components alone the
+order is KKR 63, RCB 45, Rajasthan 40, Punjab 34; adding language uptake is what closes most of the gap
+between RCB and KKR, and both versions are published in `data/attention_affinity.csv`.
 
 ### The four questions the matrix was built to answer
 
@@ -225,6 +235,85 @@ rate and the retention ratio.
 
 ---
 
+## Workstream C2 — The call to action: who picked up the words
+
+**Question: did either crowd, the new one or the old one, take the thing the club handed them?**
+
+A campaign's call to action is the cheapest affinity test available, because using a brand's own words in
+public costs the viewer something and benefits them nothing. Before measuring uptake, it is worth recording
+what each club actually asked for.
+
+| Club | Hashtag on YouTube | Hashtag on Instagram | What the film asked viewers to do |
+| --- | --- | --- | --- |
+| **RCB** | None | None | Nothing. The caption says *"12th Man Army, you're part of the operation too"* and *"Bonus points for those who stayed until the very end"* |
+| Punjab Kings | None | None | Nothing |
+| Rajasthan Royals | #RoyalsFamily #HallaBol #IPL2027 | Same | Subscribe, and *"don't forget to cheer Halla Bol"* |
+| KKR | #KolkatasMostWanted #AmiKKR #KKR | Collaboration tags | Subscribe; app download link |
+
+**Two of the four films carried no hashtag on either platform, and none of the four pinned a comment on its
+own video.** Checked across the 300 most relevant comments on each film: not one was posted by the club.
+The most valuable real estate on the page, on the day the page had an audience, was left empty by all four.
+
+### Uptake, split by who the person was
+
+Uptake is the share of a film's commenters who used the words their club promoted. The split is by whether
+that person had commented on the channel in the six months before.
+
+| | RCB | Punjab | Rajasthan | KKR |
+| --- | --- | --- | --- | --- |
+| Commenters who used the club's words | **835** (11.4%) | 2 (0.1%) | 23 (1.6%) | 14 (2.8%) |
+| Of them, known fans | 79 | 0 | 11 | 4 |
+| Of them, first-time commenters | 756 | 2 | 12 | 10 |
+| **Adoption rate among known fans** | **19.8%** | 0.0% | 4.5% | 6.1% |
+| **Adoption rate among first-timers** | 10.9% | 0.1% | 1.0% | 2.3% |
+| Return rate of people who used the words | 3.7% | — | 17.4% | 21.4% |
+| Return rate of everyone else | 1.6% | 1.5% | 3.3% | 8.7% |
+
+Three things fall out of this table.
+
+1. **In raw numbers the new crowd carried the campaign.** 756 of the 835 people who said "3PEAT" were
+   first-time commenters. *Fact, high confidence.*
+2. **In rates the old crowd carried it.** A known RCB fan was 1.8 times more likely to use the campaign's
+   words than a first-timer, and on every film the ratio runs the same way, between 1.8× and 4.5×.
+   Uptake looks like a new-audience behaviour and is really an existing-fan behaviour amplified by a very
+   large new audience. *Fact for the rates; interpretation that this is the better reading.*
+3. **Using the words goes with coming back.** People who used the campaign's words returned at 2.3× the
+   rate of those who did not on RCB, 5.3× on Rajasthan and 2.5× on KKR. This is association and the arrow
+   may well point the other way: people who already cared both repeated the slogan and came back.
+   *Interpretation, medium confidence. It cannot support a claim that saying the words caused the return.*
+
+### Did the words outlive the film?
+
+| Phrase | Club | Origin | Before the film | On the film | On the channel's other videos after |
+| --- | --- | --- | --- | --- | --- |
+| **Mission 3PEAT** | RCB | New with this campaign | 0.17% | 10.29% | **7.58%** |
+| 3PEAT Namde (fan fusion) | RCB | Invented by fans | 0.00% | 4.67% | 4.57% |
+| 12th Man Army | RCB | Standing | 0.08% | 0.45% | 0.60% |
+| Ee Sala Cup Namde | RCB | Fan chant, not promoted | 0.45% | 0.46% | 0.00% |
+| Halla Bol | Rajasthan | Standing slogan | 2.48% | 1.48% | 2.05% |
+| Ami KKR | KKR | Standing slogan | 4.62% | 2.61% | 8.07% |
+| Kolkata's Most Wanted | KKR | New with this campaign | 0.01% | 0.19% | 0.00% |
+| Greatness has many names | Punjab | New with this campaign | 0.00% | 0.10% | 0.00% |
+
+**RCB is the only club whose campaign language entered general use.** "3PEAT" went from 0.17% of the
+channel's comments to 7.6%, a 33-fold rise, and it appears under a birthday video, three farewell posts and
+a Harsha Bhogle podcast, not only under campaign content. The two clubs that promoted hashtags promoted
+slogans their fans already used, so there was nothing to adopt: Halla Bol ran at 2.48% before the film and
+2.05% after.
+
+The most interesting result is the one nobody designed. **Fans did not adopt the campaign line; they
+welded it to their own.** 377 comments and 67 fan uploads carry both "3PEAT" and the club's own chant:
+*"3 PEAT Namde"*, *"Password Expired: It's 3 Peat Namde Now"*, *"From Ee Sala Cup Namde to 3PEAT NAMDE"*.
+Meanwhile the pure chant, which the film never promoted, did not move at all. A campaign phrase that
+survives has to be something fans can do something with. *Interpretation, medium confidence.*
+
+**The caveat that matters.** RCB is chasing a third title, so the third-title story would have been live in
+December whatever the club published. The 11-day pre-film window already runs at 0.32%, above the six-month
+baseline, and the rise after the film is 24-fold against even that. The film cannot be separated from the
+season it sits in, and no claim of cause is made here.
+
+---
+
 ## Workstream D — What happens after the advertisement
 
 | Stage | What it should measure | RCB, observed | Measurable from outside? |
@@ -232,8 +321,9 @@ rate and the retention ratio.
 | 1 Exposure | Reach | 33.2M views across three platforms | Yes, but duplicated across platforms |
 | 2 Engagement | Interaction rate | 7.8% Instagram, 3.8% YouTube | Yes; watch-through is not public |
 | 3 Emotional resonance | Identity and memory in the audience's words | 5.3% identity, 3.5% legacy | Partly; writers only |
-| 4 Advocacy | Voluntary circulation and return | 1.71% share rate; 266 fan uploads from 248 channels, 14.2M views; 1.9% returned | Partly |
-| 5 **Commercial action** | Tickets, merchandise, memberships, app | **Nothing. Invisible from outside** | **No** |
+| 4 Participation | Using the campaign's own words in public | 11.4% of commenters; 90.5% of them first-timers | Partly; writers only |
+| 5 Advocacy | Voluntary circulation and return | 1.71% share rate; 266 fan uploads from 248 channels, 14.2M views; 1.9% returned | Partly |
+| 6 **Commercial action** | Tickets, merchandise, memberships, app | **Nothing. Invisible from outside** | **No** |
 
 **The missing measurement layer is the whole commercial argument, and RCB already owns the data to build
 it.** Four instruments would close it, none of them expensive:
@@ -288,6 +378,16 @@ by scrolling the four public reels in a signed-in browser; 739 carry readable te
 with runs of identical spam collapsed to one line. YouTube search:
 475 videos referencing the four films.
 
+**Call-to-action terms.** Each club's promoted words were read off its own film: the YouTube title,
+description and tags, and the Instagram caption. A phrase counts as promoted only if the club put it in
+front of viewers in one of those places. Each phrase is matched case-insensitively with a regular
+expression that allows the usual spellings ("3peat", "3-peat", "three peat"), against three populations:
+the channel's comments in the six months before the film, the film's own comments, and the channel's
+comments on other videos in the eleven days after. A phrase with a pre-film baseline is reported as a
+standing slogan, not as something the campaign created. Weeks with fewer than 30 comments are dropped from
+the weekly series. Regular expressions over-match: "most wanted" and "12th man" catch ordinary uses of the
+words, which inflates those two rows rather than the headline ones.
+
 **Privacy.** Commenter identity is stored only as a salted hash. No display names, no profile links and no
 raw comment text are published in this repository.
 
@@ -324,7 +424,12 @@ test. A second human coder would be a stronger check and is the first thing to a
    paid spend is not public.
 5. **Eleven days.** The return window is short and contains no second event. A longer window would probably
    raise every figure, though not obviously the ratios.
-6. **The indices are ordinal.** They rank four films against each other and mean nothing in isolation.
+6. **The indices are ordinal.** They rank four films against each other and mean nothing in isolation. The
+   affinity index now carries a sixth component, uptake of the club's promoted words; the five-component
+   version is published beside it so the effect of adding it is visible.
+7. **The call-to-action comparison is uneven by nature.** Two clubs promoted new phrases and two promoted
+   slogans their fans already used, so a low uptake score can mean the film gave fans nothing new to say
+   rather than that fans ignored it.
 
 ---
 

@@ -138,8 +138,11 @@
 <div class="mp-card" id="kpi-reg"><span class="mp-lab">RCB's own regulars who came back</span><span class="mp-big" data-draw="k-reg" data-source="cohorts">—</span></div>
 <div class="mp-card" id="kpi-legacy"><span class="mp-lab">Share of RCB comment likes won by comments about the club's past</span><span class="mp-big" data-draw="k-legacy">27.7%</span></div>
 </div>
-<div class="mp-card" id="card-map" data-embeddable><h2>The attention–affinity map</h2><p class="mp-note">Relative positions of the four films, 0 to 100 on each axis. Attention combines views, views per follower and YouTube engagement rate. Affinity combines identity and legacy language, advocacy, Instagram share rate and the return ratio. The scales rank these four films against each other and mean nothing on their own.</p><div class="mp-chart" data-draw="map" data-source="aa"></div></div>
+<div class="mp-card" id="card-map" data-embeddable><h2>The attention–affinity map</h2><p class="mp-note">Relative positions of the four films, 0 to 100 on each axis. Attention combines views, views per follower and YouTube engagement rate. Affinity combines identity and legacy language, advocacy, Instagram share rate, the return ratio and uptake of the campaign's own words. The scales rank these four films against each other and mean nothing on their own.</p><div class="mp-chart" data-draw="map" data-source="aa"></div></div>
 <div class="mp-card" id="card-return" data-embeddable><h2>Did the crowd come back?</h2><p class="mp-note">Return rate of each film's commenters divided by the return rate of that channel's own recent commenters. 1.0 would mean the film's crowd behaves like the channel's regulars. Every film is below it.</p><div class="mp-chart" data-draw="return"></div></div>
+<div class="mp-card" id="card-cta" data-embeddable><h2>Who picked up the campaign's words</h2><p class="mp-note">Share of each film's commenters who used the words their club promoted in the film's title, description or caption, split by whether they had commented on that channel before. The coloured bar is the people who had commented before, the grey bar the people who had not. Known fans adopt the words at two to four times the rate of first-time commenters, on every film.</p><div class="mp-chart" data-draw="cta" data-source="ctau"></div></div>
+<div class="mp-card" id="card-cta-line" data-embeddable><h2>Did the words outlive the film?</h2><p class="mp-note">How often each club's promoted words appear in the comments on its own channel, week by week. Week 0 is the week the film was released. RCB's campaign gave fans a word they did not have; the other three promoted slogans their fans already used. A line stops where a week holds fewer than 30 comments.</p><div class="mp-chart" data-draw="ctaline" data-source="ctatl"></div></div>
+<div class="mp-card" id="card-cta-terms"><h2>Every phrase, and where it came from</h2><p class="mp-note">Baseline is how often the phrase appeared on that channel in the six months before the film. A phrase with a baseline is a standing slogan, not something the film created. Carry is its share of the comments on the channel's other videos in the 11 days after.</p><div class="mp-scroll"><table data-source="cta" data-row-key="term"><thead><tr><th data-field="term">Phrase</th><th data-field="team">Team</th><th data-field="kind">Origin</th><th class="mp-n" data-field="baseline_rate">Baseline, %</th><th class="mp-n" data-field="film_rate">On the film, %</th><th class="mp-n" data-field="carry_rate">Carry, %</th><th class="mp-n" data-field="unseen_share">First-timers among users, %</th></tr></thead><tbody data-draw="t-cta"></tbody></table></div></div>
 <div class="mp-card" id="card-drivers" data-embeddable><h2>What drew attention, and what showed affinity</h2><p class="mp-note" data-draw="drivers-note"></p>
 <label class="mp-lab" for="aa-pick">Film</label> <select id="aa-pick" data-draw="aa-pick" data-source="drivers"></select>
 <div class="mp-chart" data-draw="drivers" data-source="drivers"></div></div>
@@ -211,12 +214,12 @@ function hbars(el, rows, { label, series, fmt, max }) {
   });
 }
 
-function lines(el, groups, { yfmt, xmax, xlab, unit }) {
+function lines(el, groups, { yfmt, xmin, xmax, xlab, unit, xname }) {
   el.replaceChildren();
   const key = d3.select(el).append('div').attr('class', 'mp-key');
   if (groups.length > 1) groups.forEach((g) => { const s = key.append('span'); s.append('i').style('background', g.color); s.append('span').text(g.name); });
   const W = el.clientWidth || 340, H = 240, m = { l: 44, r: 16, t: 10, b: 34 };
-  const x = d3.scaleLinear([0, xmax], [m.l, W - m.r]);
+  const x = d3.scaleLinear([xmin || 0, xmax], [m.l, W - m.r]);
   const y = d3.scaleLinear([0, d3.max(groups, (g) => d3.max(g.pts, (p) => p[1]))], [H - m.b, m.t]).nice(4);
   const svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
     .attr('aria-label', groups.map((g) => `${g.name} ends at ${nf(g.pts.at(-1)[1])}`).join('; '));
@@ -232,7 +235,7 @@ function lines(el, groups, { yfmt, xmax, xlab, unit }) {
     const h = x.invert(d3.pointer(e, svg.node())[0]), near = (g) => d3.least(g.pts, (p) => Math.abs(p[0] - h));
     const p0 = near(groups[0]);
     rule.style('display', null).attr('x1', x(p0[0])).attr('x2', x(p0[0]));
-    tip.show(e, `Hour ${d3.format('.0f')(p0[0])}: ` + groups.map((g) => `${groups.length > 1 ? g.name + ' ' : ''}${nf(near(g)[1])}`).join(', ') + ` ${unit}`);
+    tip.show(e, `${xname || 'Hour'} ${d3.format('.0f')(p0[0])}: ` + groups.map((g) => `${groups.length > 1 ? g.name + ' ' : ''}${nf(near(g)[1])}`).join(', ') + ` ${unit}`);
   }).on('pointerleave', () => { tip.hide(); rule.style('display', 'none'); });
 }
 
@@ -391,6 +394,23 @@ dash.draw('drivers', (el) => {
     .sort((a, b) => (a.group === b.group ? b.share - a.share : a.group === 'attention' ? -1 : 1));
   hbars(el, mine, { label: (d) => d.label, series: [{ key: 'share', name: '%', color: (d) => (d.group === 'affinity' ? teamColor(aaTeam) : GREY) }], fmt: d3.format('.1f') });
 });
+dash.draw('cta', (el) => {
+  const r = rowsOf('ctau'); if (!r) return fail(el, 'ctau');
+  const rows = [...r].sort((a, b) => b.known_adopt_rate - a.known_adopt_rate);
+  hbars(el, rows, { label: (d) => d.team, fmt: d3.format('.2f'), series: [
+    { key: 'known_adopt_rate', name: '% of known fans', color: (d) => teamColor(d.team) },
+    { key: 'unseen_adopt_rate', name: '% of first-time commenters', color: () => GREY }] });
+});
+dash.draw('ctaline', (el) => {
+  const r = rowsOf('ctatl'); if (!r) return fail(el, 'ctatl');
+  const g = d3.groups(r, (d) => d.team).map(([name, v]) => {
+    const first = v.findIndex((d) => d.after_film === 'True');
+    return { name, color: teamColor(name), pts: v.map((d, i) => [i - (first < 0 ? v.length : first), +d.rate]) };
+  });
+  const xmin = d3.min(g, (s) => s.pts[0][0]), xmax = d3.max(g, (s) => s.pts.at(-1)[0]);
+  lines(el, g, { yfmt: (t) => d3.format('.1f')(t) + '%', xmin, xmax, xlab: 'Weeks from release', unit: '% of comments', xname: 'Week' });
+});
+table('t-cta', 'cta', [['term'], ['team'], ['kind'], ['baseline_rate', d3.format('.2f')], ['film_rate', d3.format('.2f')], ['carry_rate', d3.format('.2f')], ['unseen_share', d3.format('.0f')]]);
 table('t-cohorts', 'cohorts', [['team'], ['cohort'], ['people', nf], ['returned', nf], ['return_rate', d3.format('.2f')], ['vs_control', (v) => d3.format('.2f')(v) + '×']]);
 table('t-journey', 'journey', [['stage'], ['measure'], ['rcb'], ['gap']]);
 table('t-fan', 'fanvids', [['team'], ['fan_videos', nf], ['channels', nf], ['total_views', nf]]);

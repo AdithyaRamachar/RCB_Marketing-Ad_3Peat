@@ -62,3 +62,18 @@ All counts are a snapshot from 26 December 2026. Rates are percentages.
 | Unseen | Did not. A ceiling on new fans, not a count of them |
 | Returned | Commented on a video the channel published after the film, within 11 days of release |
 | vs regulars | A group's return rate divided by that channel's recent commenters' return rate |
+
+### Call-to-action uptake (added 31 December 2026)
+
+| File | What it holds |
+| --- | --- |
+| `cta_terms.csv` | One row per promoted or fan phrase: where it came from, how often it appeared on the channel before the film, on the film, and on the channel's other videos in the 11 days after, and who used it |
+| `cta_uptake.csv` | One row per team: how many of the film's commenters used the club's promoted words, split into people who had commented on the channel before and people who had not, with each group's return rate |
+| `cta_timeline.csv` | Weekly share of each channel's comments that carry that club's promoted words, from 1 October. Weeks with fewer than 30 comments are dropped |
+| `cta_fan_titles.csv` | Fan uploads whose titles carry the club's campaign words. Search-based and capped, so counts are floors |
+
+Definitions used in these files. **Promoted**: the club put the phrase in the film's YouTube title,
+description or tags, or in the Instagram caption. **Campaign**: a phrase this film introduced or led with.
+**Standing**: the club's existing slogan, which fans were already using. **Baseline**: the phrase's share of
+that channel's comments in the six months before the film. **Carry**: its share of the comments on the
+channel's other videos in the 11 days after. A phrase with a baseline was not created by the campaign.
