@@ -1,0 +1,5 @@
+team,new_words,people,users,uptake,known_users,unseen_users,unseen_share,known_adopt_rate,unseen_adopt_rate,user_return_rate,other_return_rate,baseline_rate,carry_rate
+RCB,True,7352,835,11.36,79,756,90.5,19.75,10.87,3.71,1.61,0.246,8.096
+Punjab Kings,True,1907,2,0.1,0,2,100.0,0.0,0.12,0.0,1.52,0.0,0.0
+Rajasthan Royals,False,1447,23,1.59,11,12,52.2,4.53,1.0,17.39,3.3,2.548,2.208
+KKR,True,499,14,2.81,4,10,71.4,6.06,2.31,21.43,8.66,4.63,8.071

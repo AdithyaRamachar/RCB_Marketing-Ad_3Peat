@@ -1,0 +1,12 @@
+term,team,kind,promoted,baseline_rate,film_rate,carry_rate,film_comments,users,known_users,unseen_users,unseen_share,user_return_rate,other_return_rate
+Mission 3PEAT,RCB,campaign,True,0.166,10.291,7.58,831,817,75,742,90.8,3.55,1.64
+12th Man Army,RCB,campaign,True,0.08,0.446,0.603,36,32,8,24,75.0,12.5,1.8
+Ee Sala Cup Namde,RCB,chant,False,0.448,0.458,0.0,37,37,5,32,86.5,5.41,1.83
+3PEAT Namde (fusion),RCB,fusion,False,0.0,4.669,4.565,377,374,32,342,91.4,3.74,1.75
+Greatness has many names,Punjab Kings,campaign,True,0.0,0.098,0.0,2,2,0,2,100.0,0.0,1.52
+Punjab calls them Kings,Punjab Kings,campaign,True,0.0,0.049,0.0,1,1,0,1,100.0,0.0,1.52
+Sadda Punjab,Punjab Kings,standing,False,0.225,0.098,0.0,2,2,1,1,50.0,50.0,1.47
+Halla Bol,Rajasthan Royals,standing,True,2.476,1.481,2.05,23,23,11,12,52.2,17.39,3.3
+Royals Family,Rajasthan Royals,standing,True,0.082,0.0,0.158,0,0,0,0,0.0,0.0,3.52
+Kolkata's Most Wanted,KKR,campaign,True,0.008,0.187,0.0,1,1,0,1,100.0,0.0,9.04
+Ami KKR,KKR,standing,True,4.621,2.612,8.071,14,13,4,9,69.2,23.08,8.64

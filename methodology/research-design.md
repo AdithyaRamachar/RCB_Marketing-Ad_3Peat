@@ -110,3 +110,27 @@ Display names, profile links and raw comment text stay out of this repository.
 3. The return window is 11 days and contains no second campaign event.
 4. The four films differ in length, release date and promotion, and paid spend is not public.
 5. The two indices are relative to these four films only.
+
+## Addendum, 31 December 2026: call-to-action uptake
+
+Added at Adithya's request, to ask how many new and returning viewers picked up the call to action or
+hashtag each club promoted.
+
+**What counts as the call to action.** Only words the club put in front of viewers: the YouTube title,
+description or tags, and the Instagram caption of that club's own film. Two of the four films carried no
+hashtag on either platform, and none of the four had a pinned comment from the club on its own video,
+checked across the 300 most relevant comments on each.
+
+**Measurement.** Each phrase is matched with a case-insensitive regular expression against three
+populations: the channel's comments in the six months before the film (baseline), the film's own comments
+(uptake), and the channel's comments on other videos in the 11 days after (carry). Uptake is counted by
+person, not by comment, and split by whether that person had commented on the channel before the film, so
+the same known / unseen cohorts as the retention analysis are used throughout.
+
+**Reading the result.** A phrase with a pre-film baseline is a standing slogan, so a low uptake score means
+the film gave fans nothing new to say rather than that fans ignored it. The link between using a club's
+words and returning to its channel is association only: fans who already cared are likelier to do both.
+Regular expressions over-match on short phrases such as "most wanted" and "12th man".
+
+**Affinity index.** Uptake of the club's promoted words was added as a sixth component. The five-component
+version is kept in the same file as `affinity_index_5` so the effect of adding it stays visible.
